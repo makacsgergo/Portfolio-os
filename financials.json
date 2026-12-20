@@ -7,7 +7,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:03Z",
+    "price_updated_utc": "2026-12-20T13:45:51Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -621,7 +621,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:38Z",
+    "price_updated_utc": "2026-12-20T13:38:19Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -1267,7 +1267,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:39Z",
+    "price_updated_utc": "2026-12-20T13:38:20Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -1947,7 +1947,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:40Z",
+    "price_updated_utc": "2026-12-20T13:38:22Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -2498,7 +2498,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:41Z",
+    "price_updated_utc": "2026-12-20T13:38:23Z",
     "years": [
       "FY2021",
       "FY2022",
@@ -2932,7 +2932,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:43Z",
+    "price_updated_utc": "2026-12-20T13:38:24Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -3489,7 +3489,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:44Z",
+    "price_updated_utc": "2026-12-20T13:38:25Z",
     "years": [
       "FY2015",
       "FY2016",
@@ -3868,7 +3868,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:45Z",
+    "price_updated_utc": "2026-12-20T13:38:27Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -4342,7 +4342,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:46Z",
+    "price_updated_utc": "2026-12-20T13:38:28Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -4994,7 +4994,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:47Z",
+    "price_updated_utc": "2026-12-20T13:38:29Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -5608,7 +5608,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:48Z",
+    "price_updated_utc": "2026-12-20T13:38:31Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -6133,7 +6133,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:49Z",
+    "price_updated_utc": "2026-12-20T13:38:32Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -6546,7 +6546,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:51Z",
+    "price_updated_utc": "2026-12-20T13:38:34Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -7137,7 +7137,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:52Z",
+    "price_updated_utc": "2026-12-20T13:38:35Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -7695,7 +7695,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:53Z",
+    "price_updated_utc": "2026-12-20T13:38:36Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -8693,7 +8693,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:54Z",
+    "price_updated_utc": "2026-12-20T13:38:38Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -9034,7 +9034,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:56Z",
+    "price_updated_utc": "2026-12-20T13:38:39Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -9437,7 +9437,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:57Z",
+    "price_updated_utc": "2026-12-20T13:38:42Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -9839,7 +9839,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:58Z",
+    "price_updated_utc": "2026-12-20T13:38:43Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -10230,7 +10230,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:28:59Z",
+    "price_updated_utc": "2026-12-20T13:38:45Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -10732,7 +10732,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:00Z",
+    "price_updated_utc": "2026-12-20T13:38:46Z",
     "years": [
       "FY2024",
       "FY2025"
@@ -11050,7 +11050,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:01Z",
+    "price_updated_utc": "2026-12-20T13:38:47Z",
     "years": [
       "FY2015",
       "FY2016",
@@ -11730,7 +11730,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:03Z",
+    "price_updated_utc": "2026-12-20T13:38:48Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -12266,7 +12266,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:04Z",
+    "price_updated_utc": "2026-12-20T13:38:50Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -12656,7 +12656,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:05Z",
+    "price_updated_utc": "2026-12-20T13:38:52Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -13266,7 +13266,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:06Z",
+    "price_updated_utc": "2026-12-20T13:38:53Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -13768,7 +13768,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:07Z",
+    "price_updated_utc": "2026-12-20T13:38:54Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -14443,7 +14443,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:08Z",
+    "price_updated_utc": "2026-12-20T13:38:55Z",
     "years": [
       "FY2019",
       "FY2020",
@@ -14959,7 +14959,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:09Z",
+    "price_updated_utc": "2026-12-20T13:38:57Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -15634,7 +15634,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:10Z",
+    "price_updated_utc": "2026-12-20T13:38:58Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -16129,7 +16129,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:12Z",
+    "price_updated_utc": "2026-12-20T13:39:00Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -16775,7 +16775,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:14Z",
+    "price_updated_utc": "2026-12-20T13:39:01Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -17148,7 +17148,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:15Z",
+    "price_updated_utc": "2026-12-20T13:39:02Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -17700,7 +17700,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:16Z",
+    "price_updated_utc": "2026-12-20T13:39:03Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -18324,7 +18324,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:18Z",
+    "price_updated_utc": "2026-12-20T13:39:04Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -18860,7 +18860,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:19Z",
+    "price_updated_utc": "2026-12-20T13:39:05Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -19355,7 +19355,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:21Z",
+    "price_updated_utc": "2026-12-20T13:39:06Z",
     "years": [
       "FY2015",
       "FY2016",
@@ -20007,7 +20007,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:22Z",
+    "price_updated_utc": "2026-12-20T13:39:08Z",
     "years": [
       "FY2021",
       "FY2022",
@@ -20238,7 +20238,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:23Z",
+    "price_updated_utc": "2026-12-20T13:39:10Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -20793,7 +20793,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:24Z",
+    "price_updated_utc": "2026-12-20T13:39:11Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -21420,7 +21420,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:25Z",
+    "price_updated_utc": "2026-12-20T13:39:12Z",
     "years": [
       "FY2022",
       "FY2023",
@@ -21670,7 +21670,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:26Z",
+    "price_updated_utc": "2026-12-20T13:39:13Z",
     "years": [
       "FY2021",
       "FY2022",
@@ -22155,7 +22155,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:28Z",
+    "price_updated_utc": "2026-12-20T13:39:16Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -22764,7 +22764,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:29Z",
+    "price_updated_utc": "2026-12-20T13:39:17Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -23032,7 +23032,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:30Z",
+    "price_updated_utc": "2026-12-20T13:39:18Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -23344,7 +23344,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:33Z",
+    "price_updated_utc": "2026-12-20T13:39:21Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -23935,7 +23935,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:34Z",
+    "price_updated_utc": "2026-12-20T13:39:22Z",
     "years": [
       "FY2018",
       "FY2019",
@@ -24521,7 +24521,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:35Z",
+    "price_updated_utc": "2026-12-20T13:39:24Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -25018,7 +25018,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:36Z",
+    "price_updated_utc": "2026-12-20T13:39:25Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -25613,7 +25613,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:37Z",
+    "price_updated_utc": "2026-12-20T13:39:26Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -26293,7 +26293,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:39Z",
+    "price_updated_utc": "2026-12-20T13:39:28Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -26767,7 +26767,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:40Z",
+    "price_updated_utc": "2026-12-20T13:39:29Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -27402,7 +27402,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:41Z",
+    "price_updated_utc": "2026-12-20T13:39:30Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -27985,7 +27985,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:42Z",
+    "price_updated_utc": "2026-12-20T13:39:31Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -28319,7 +28319,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:44Z",
+    "price_updated_utc": "2026-12-20T13:39:33Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -28894,7 +28894,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:46Z",
+    "price_updated_utc": "2026-12-20T13:39:35Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -29535,7 +29535,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:47Z",
+    "price_updated_utc": "2026-12-20T13:39:36Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -30151,7 +30151,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:48Z",
+    "price_updated_utc": "2026-12-20T13:39:37Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -30717,7 +30717,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:49Z",
+    "price_updated_utc": "2026-12-20T13:39:38Z",
     "years": [
       "FY2018",
       "FY2019",
@@ -31260,7 +31260,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:50Z",
+    "price_updated_utc": "2026-12-20T13:39:40Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -31757,7 +31757,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:52Z",
+    "price_updated_utc": "2026-12-20T13:39:42Z",
     "years": [
       "FY2023",
       "FY2024",
@@ -32114,7 +32114,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:53Z",
+    "price_updated_utc": "2026-12-20T13:39:44Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -32671,7 +32671,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:54Z",
+    "price_updated_utc": "2026-12-20T13:39:46Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -33306,7 +33306,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:55Z",
+    "price_updated_utc": "2026-12-20T13:39:48Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -33789,7 +33789,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:56Z",
+    "price_updated_utc": "2026-12-20T13:39:49Z",
     "years": [
       "FY2024",
       "FY2025"
@@ -34105,7 +34105,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:57Z",
+    "price_updated_utc": "2026-12-20T13:39:50Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -34635,7 +34635,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:58Z",
+    "price_updated_utc": "2026-12-20T13:39:52Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -35047,7 +35047,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:59Z",
+    "price_updated_utc": "2026-12-20T13:39:53Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -35617,7 +35617,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:01Z",
+    "price_updated_utc": "2026-12-20T13:39:55Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -36092,7 +36092,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:01Z",
+    "price_updated_utc": "2026-12-20T13:39:56Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -36707,7 +36707,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:03Z",
+    "price_updated_utc": "2026-12-20T13:39:57Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -37108,7 +37108,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:04Z",
+    "price_updated_utc": "2026-12-20T13:39:59Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -37512,7 +37512,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:05Z",
+    "price_updated_utc": "2026-12-20T13:40:01Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -37958,7 +37958,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:06Z",
+    "price_updated_utc": "2026-12-20T13:40:02Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -38449,7 +38449,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:07Z",
+    "price_updated_utc": "2026-12-20T13:40:03Z",
     "years": [
       "FY2020",
       "FY2021",
@@ -38963,7 +38963,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:08Z",
+    "price_updated_utc": "2026-12-20T13:40:05Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -39466,7 +39466,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:09Z",
+    "price_updated_utc": "2026-12-20T13:40:06Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -40070,7 +40070,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:10Z",
+    "price_updated_utc": "2026-12-20T13:40:08Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -40439,7 +40439,7 @@
     "price_currency": "USD",
     "exchange": "BTS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:11Z",
+    "price_updated_utc": "2026-12-20T13:40:09Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -41080,7 +41080,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:12Z",
+    "price_updated_utc": "2026-12-20T13:40:11Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -41638,7 +41638,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:14Z",
+    "price_updated_utc": "2026-12-20T13:40:14Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -42096,7 +42096,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:15Z",
+    "price_updated_utc": "2026-12-20T13:40:16Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -42631,7 +42631,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:16Z",
+    "price_updated_utc": "2026-12-20T13:40:17Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -43237,7 +43237,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:17Z",
+    "price_updated_utc": "2026-12-20T13:40:18Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -43895,7 +43895,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:18Z",
+    "price_updated_utc": "2026-12-20T13:40:19Z",
     "years": [
       "FY2022",
       "FY2023",
@@ -44303,7 +44303,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:19Z",
+    "price_updated_utc": "2026-12-20T13:40:20Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -44923,7 +44923,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:20Z",
+    "price_updated_utc": "2026-12-20T13:40:22Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -45382,7 +45382,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:21Z",
+    "price_updated_utc": "2026-12-20T13:40:23Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -46039,7 +46039,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:22Z",
+    "price_updated_utc": "2026-12-20T13:40:25Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -46597,7 +46597,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:23Z",
+    "price_updated_utc": "2026-12-20T13:40:26Z",
     "years": [
       "FY2018",
       "FY2019",
@@ -47092,7 +47092,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:25Z",
+    "price_updated_utc": "2026-12-20T13:40:27Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -47706,7 +47706,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:26Z",
+    "price_updated_utc": "2026-12-20T13:40:29Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -48118,7 +48118,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:27Z",
+    "price_updated_utc": "2026-12-20T13:40:30Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -48781,7 +48781,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:29Z",
+    "price_updated_utc": "2026-12-20T13:40:31Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -49334,7 +49334,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:30Z",
+    "price_updated_utc": "2026-12-20T13:40:32Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -49791,7 +49791,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:31Z",
+    "price_updated_utc": "2026-12-20T13:40:34Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -50209,7 +50209,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:33Z",
+    "price_updated_utc": "2026-12-20T13:40:35Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -50683,7 +50683,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:35Z",
+    "price_updated_utc": "2026-12-20T13:40:36Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -51249,7 +51249,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:36Z",
+    "price_updated_utc": "2026-12-20T13:40:37Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -51856,7 +51856,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:37Z",
+    "price_updated_utc": "2026-12-20T13:40:39Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -52438,7 +52438,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:38Z",
+    "price_updated_utc": "2026-12-20T13:40:40Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -53045,7 +53045,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:39Z",
+    "price_updated_utc": "2026-12-20T13:40:42Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -53440,7 +53440,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:40Z",
+    "price_updated_utc": "2026-12-20T13:40:43Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -53992,7 +53992,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:41Z",
+    "price_updated_utc": "2026-12-20T13:40:44Z",
     "years": [
       "FY2021",
       "FY2022",
@@ -54483,7 +54483,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:42Z",
+    "price_updated_utc": "2026-12-20T13:40:45Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -55163,7 +55163,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:43Z",
+    "price_updated_utc": "2026-12-20T13:40:46Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -55571,7 +55571,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:44Z",
+    "price_updated_utc": "2026-12-20T13:40:48Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -56223,7 +56223,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:45Z",
+    "price_updated_utc": "2026-12-20T13:40:49Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -56881,7 +56881,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:46Z",
+    "price_updated_utc": "2026-12-20T13:40:50Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -57439,7 +57439,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:47Z",
+    "price_updated_utc": "2026-12-20T13:40:51Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -57913,7 +57913,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:49Z",
+    "price_updated_utc": "2026-12-20T13:40:53Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -58243,7 +58243,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:50Z",
+    "price_updated_utc": "2026-12-20T13:40:54Z",
     "years": [
       "FY2020",
       "FY2023",
@@ -58721,7 +58721,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:51Z",
+    "price_updated_utc": "2026-12-20T13:40:56Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -59339,7 +59339,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:52Z",
+    "price_updated_utc": "2026-12-20T13:40:57Z",
     "years": [
       "FY2015",
       "FY2016",
@@ -60003,7 +60003,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:53Z",
+    "price_updated_utc": "2026-12-20T13:40:58Z",
     "years": [
       "FY2020",
       "FY2021",
@@ -60376,7 +60376,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:55Z",
+    "price_updated_utc": "2026-12-20T13:41:01Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -61046,7 +61046,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:56Z",
+    "price_updated_utc": "2026-12-20T13:41:02Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -61692,7 +61692,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:57Z",
+    "price_updated_utc": "2026-12-20T13:41:03Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -62160,7 +62160,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:58Z",
+    "price_updated_utc": "2026-12-20T13:41:04Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -62818,7 +62818,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:59Z",
+    "price_updated_utc": "2026-12-20T13:41:05Z",
     "years": [
       "FY2019",
       "FY2020",
@@ -63262,7 +63262,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:00Z",
+    "price_updated_utc": "2026-12-20T13:41:06Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -63774,7 +63774,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:02Z",
+    "price_updated_utc": "2026-12-20T13:41:08Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -64390,7 +64390,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:03Z",
+    "price_updated_utc": "2026-12-20T13:41:10Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -64869,7 +64869,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:04Z",
+    "price_updated_utc": "2026-12-20T13:41:11Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -65472,7 +65472,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:05Z",
+    "price_updated_utc": "2026-12-20T13:41:12Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -66073,7 +66073,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:06Z",
+    "price_updated_utc": "2026-12-20T13:41:13Z",
     "years": [
       "FY2020",
       "FY2021",
@@ -66464,7 +66464,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:07Z",
+    "price_updated_utc": "2026-12-20T13:41:15Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -66970,7 +66970,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:08Z",
+    "price_updated_utc": "2026-12-20T13:41:16Z",
     "years": [
       "FY2019",
       "FY2020",
@@ -67411,7 +67411,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:09Z",
+    "price_updated_utc": "2026-12-20T13:41:17Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -67930,7 +67930,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:10Z",
+    "price_updated_utc": "2026-12-20T13:41:19Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -68439,7 +68439,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:11Z",
+    "price_updated_utc": "2026-12-20T13:41:21Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -69028,7 +69028,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:12Z",
+    "price_updated_utc": "2026-12-20T13:41:22Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -69621,7 +69621,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:15Z",
+    "price_updated_utc": "2026-12-20T13:41:23Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -70256,7 +70256,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:16Z",
+    "price_updated_utc": "2026-12-20T13:41:24Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -70663,7 +70663,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:17Z",
+    "price_updated_utc": "2026-12-20T13:41:26Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -71221,7 +71221,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:18Z",
+    "price_updated_utc": "2026-12-20T13:41:27Z",
     "years": [
       "FY2019",
       "FY2020",
@@ -71789,7 +71789,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:19Z",
+    "price_updated_utc": "2026-12-20T13:41:29Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -72108,7 +72108,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:20Z",
+    "price_updated_utc": "2026-12-20T13:41:31Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -72756,7 +72756,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:22Z",
+    "price_updated_utc": "2026-12-20T13:41:32Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -73169,7 +73169,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:23Z",
+    "price_updated_utc": "2026-12-20T13:41:33Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -73785,7 +73785,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:24Z",
+    "price_updated_utc": "2026-12-20T13:41:34Z",
     "years": [
       "FY2019",
       "FY2020",
@@ -74221,7 +74221,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:26Z",
+    "price_updated_utc": "2026-12-20T13:41:36Z",
     "years": [
       "FY2015",
       "FY2016",
@@ -74780,7 +74780,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:27Z",
+    "price_updated_utc": "2026-12-20T13:41:37Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -75349,7 +75349,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:28Z",
+    "price_updated_utc": "2026-12-20T13:41:38Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -75867,7 +75867,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:29Z",
+    "price_updated_utc": "2026-12-20T13:41:40Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -76457,7 +76457,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:30Z",
+    "price_updated_utc": "2026-12-20T13:41:41Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -76937,7 +76937,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:31Z",
+    "price_updated_utc": "2026-12-20T13:41:42Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -77494,7 +77494,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:32Z",
+    "price_updated_utc": "2026-12-20T13:41:43Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -78030,7 +78030,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:34Z",
+    "price_updated_utc": "2026-12-20T13:41:45Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -78694,7 +78694,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:35Z",
+    "price_updated_utc": "2026-12-20T13:41:47Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -79275,7 +79275,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:37Z",
+    "price_updated_utc": "2026-12-20T13:41:48Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -79786,7 +79786,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:39Z",
+    "price_updated_utc": "2026-12-20T13:41:50Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -80324,7 +80324,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:40Z",
+    "price_updated_utc": "2026-12-20T13:41:51Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -80857,7 +80857,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:41Z",
+    "price_updated_utc": "2026-12-20T13:41:52Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -81136,7 +81136,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:43Z",
+    "price_updated_utc": "2026-12-20T13:41:54Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -81760,7 +81760,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:44Z",
+    "price_updated_utc": "2026-12-20T13:41:55Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -82245,7 +82245,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:45Z",
+    "price_updated_utc": "2026-12-20T13:41:56Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -82813,7 +82813,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:46Z",
+    "price_updated_utc": "2026-12-20T13:41:58Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -83322,7 +83322,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:47Z",
+    "price_updated_utc": "2026-12-20T13:41:59Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -83864,7 +83864,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:48Z",
+    "price_updated_utc": "2026-12-20T13:42:01Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -84365,7 +84365,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:49Z",
+    "price_updated_utc": "2026-12-20T13:42:03Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -84983,7 +84983,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:51Z",
+    "price_updated_utc": "2026-12-20T13:42:05Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -85584,7 +85584,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:52Z",
+    "price_updated_utc": "2026-12-20T13:42:06Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -86098,7 +86098,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:54Z",
+    "price_updated_utc": "2026-12-20T13:42:08Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -86673,7 +86673,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:55Z",
+    "price_updated_utc": "2026-12-20T13:42:09Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -87076,7 +87076,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:56Z",
+    "price_updated_utc": "2026-12-20T13:42:10Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -87712,7 +87712,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:57Z",
+    "price_updated_utc": "2026-12-20T13:42:12Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -88313,7 +88313,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:59Z",
+    "price_updated_utc": "2026-12-20T13:42:14Z",
     "years": [
       "FY2018",
       "FY2019",
@@ -88800,7 +88800,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:00Z",
+    "price_updated_utc": "2026-12-20T13:42:15Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -89474,7 +89474,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:01Z",
+    "price_updated_utc": "2026-12-20T13:42:17Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -90076,7 +90076,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:02Z",
+    "price_updated_utc": "2026-12-20T13:42:18Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -90671,7 +90671,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:03Z",
+    "price_updated_utc": "2026-12-20T13:42:20Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -91151,7 +91151,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:04Z",
+    "price_updated_utc": "2026-12-20T13:42:22Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -91775,7 +91775,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:05Z",
+    "price_updated_utc": "2026-12-20T13:42:23Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -92262,7 +92262,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:06Z",
+    "price_updated_utc": "2026-12-20T13:42:24Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -92753,7 +92753,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:07Z",
+    "price_updated_utc": "2026-12-20T13:42:26Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -93277,7 +93277,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:08Z",
+    "price_updated_utc": "2026-12-20T13:42:27Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -93925,7 +93925,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:09Z",
+    "price_updated_utc": "2026-12-20T13:42:29Z",
     "years": [
       "FY2015",
       "FY2016",
@@ -94526,7 +94526,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:11Z",
+    "price_updated_utc": "2026-12-20T13:42:30Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -95167,7 +95167,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:12Z",
+    "price_updated_utc": "2026-12-20T13:42:31Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -95762,7 +95762,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:14Z",
+    "price_updated_utc": "2026-12-20T13:42:33Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -96273,7 +96273,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:16Z",
+    "price_updated_utc": "2026-12-20T13:42:36Z",
     "years": [
       "FY2024",
       "FY2025"
@@ -96676,7 +96676,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:17Z",
+    "price_updated_utc": "2026-12-20T13:42:37Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -97314,7 +97314,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:18Z",
+    "price_updated_utc": "2026-12-20T13:42:38Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -97960,7 +97960,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:20Z",
+    "price_updated_utc": "2026-12-20T13:42:40Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -98590,7 +98590,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:21Z",
+    "price_updated_utc": "2026-12-20T13:42:41Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -99042,7 +99042,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:22Z",
+    "price_updated_utc": "2026-12-20T13:42:44Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -99416,7 +99416,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:23Z",
+    "price_updated_utc": "2026-12-20T13:42:45Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -100008,7 +100008,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:24Z",
+    "price_updated_utc": "2026-12-20T13:42:47Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -100644,7 +100644,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:25Z",
+    "price_updated_utc": "2026-12-20T13:42:48Z",
     "years": [
       "FY2019",
       "FY2020",
@@ -101014,7 +101014,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:26Z",
+    "price_updated_utc": "2026-12-20T13:42:49Z",
     "years": [
       "FY2019",
       "FY2020",
@@ -101384,7 +101384,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:27Z",
+    "price_updated_utc": "2026-12-20T13:42:50Z",
     "years": [
       "FY2015",
       "FY2016",
@@ -101715,7 +101715,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:29Z",
+    "price_updated_utc": "2026-12-20T13:42:51Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -102350,7 +102350,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:30Z",
+    "price_updated_utc": "2026-12-20T13:42:52Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -103030,7 +103030,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:31Z",
+    "price_updated_utc": "2026-12-20T13:42:53Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -103710,7 +103710,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:32Z",
+    "price_updated_utc": "2026-12-20T13:42:55Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -104188,7 +104188,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:33Z",
+    "price_updated_utc": "2026-12-20T13:42:56Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -104769,7 +104769,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:34Z",
+    "price_updated_utc": "2026-12-20T13:42:57Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -105248,7 +105248,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:35Z",
+    "price_updated_utc": "2026-12-20T13:42:58Z",
     "years": [
       "FY2023",
       "FY2024",
@@ -105620,7 +105620,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:37Z",
+    "price_updated_utc": "2026-12-20T13:43:00Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -106274,7 +106274,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:39Z",
+    "price_updated_utc": "2026-12-20T13:43:01Z",
     "years": [
       "FY2024",
       "FY2025"
@@ -106581,7 +106581,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:41Z",
+    "price_updated_utc": "2026-12-20T13:43:03Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -107145,7 +107145,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:43Z",
+    "price_updated_utc": "2026-12-20T13:43:04Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -107757,7 +107757,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:44Z",
+    "price_updated_utc": "2026-12-20T13:43:05Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -108282,7 +108282,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:46Z",
+    "price_updated_utc": "2026-12-20T13:43:07Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -108678,7 +108678,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:47Z",
+    "price_updated_utc": "2026-12-20T13:43:08Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -109158,7 +109158,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:48Z",
+    "price_updated_utc": "2026-12-20T13:43:09Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -109815,7 +109815,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:49Z",
+    "price_updated_utc": "2026-12-20T13:43:10Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -110395,7 +110395,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:50Z",
+    "price_updated_utc": "2026-12-20T13:43:11Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -110975,7 +110975,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:51Z",
+    "price_updated_utc": "2026-12-20T13:43:13Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -111607,7 +111607,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:52Z",
+    "price_updated_utc": "2026-12-20T13:43:14Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -112225,7 +112225,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:54Z",
+    "price_updated_utc": "2026-12-20T13:43:16Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -112722,7 +112722,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:55Z",
+    "price_updated_utc": "2026-12-20T13:43:18Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -113080,7 +113080,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:57Z",
+    "price_updated_utc": "2026-12-20T13:43:21Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -113715,7 +113715,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:59Z",
+    "price_updated_utc": "2026-12-20T13:43:22Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -114350,7 +114350,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:01Z",
+    "price_updated_utc": "2026-12-20T13:43:24Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -114947,7 +114947,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:02Z",
+    "price_updated_utc": "2026-12-20T13:43:25Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -115416,7 +115416,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:03Z",
+    "price_updated_utc": "2026-12-20T13:43:26Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -115907,7 +115907,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:05Z",
+    "price_updated_utc": "2026-12-20T13:43:28Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -116506,7 +116506,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:06Z",
+    "price_updated_utc": "2026-12-20T13:43:30Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -116917,7 +116917,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:07Z",
+    "price_updated_utc": "2026-12-20T13:43:31Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -117526,7 +117526,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:09Z",
+    "price_updated_utc": "2026-12-20T13:43:32Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -118023,7 +118023,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:11Z",
+    "price_updated_utc": "2026-12-20T13:43:33Z",
     "years": [
       "FY2015",
       "FY2016",
@@ -118703,7 +118703,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:13Z",
+    "price_updated_utc": "2026-12-20T13:43:37Z",
     "years": [
       "FY2021",
       "FY2022",
@@ -119044,7 +119044,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:15Z",
+    "price_updated_utc": "2026-12-20T13:43:38Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -119690,7 +119690,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:16Z",
+    "price_updated_utc": "2026-12-20T13:43:40Z",
     "years": [
       "FY2016",
       "FY2018",
@@ -120370,7 +120370,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:18Z",
+    "price_updated_utc": "2026-12-20T13:43:41Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -121005,7 +121005,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:19Z",
+    "price_updated_utc": "2026-12-20T13:43:42Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -121580,7 +121580,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:21Z",
+    "price_updated_utc": "2026-12-20T13:43:44Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -122028,7 +122028,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:22Z",
+    "price_updated_utc": "2026-12-20T13:43:46Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -122637,7 +122637,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:23Z",
+    "price_updated_utc": "2026-12-20T13:43:47Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -123283,7 +123283,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:25Z",
+    "price_updated_utc": "2026-12-20T13:43:48Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -123812,7 +123812,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:26Z",
+    "price_updated_utc": "2026-12-20T13:43:51Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -124458,7 +124458,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:27Z",
+    "price_updated_utc": "2026-12-20T13:43:52Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -124720,7 +124720,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:28Z",
+    "price_updated_utc": "2026-12-20T13:43:53Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -125245,7 +125245,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:29Z",
+    "price_updated_utc": "2026-12-20T13:43:55Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -125803,7 +125803,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:30Z",
+    "price_updated_utc": "2026-12-20T13:43:56Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -126483,7 +126483,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:31Z",
+    "price_updated_utc": "2026-12-20T13:43:57Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -127130,7 +127130,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:33Z",
+    "price_updated_utc": "2026-12-20T13:43:59Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -127810,7 +127810,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:34Z",
+    "price_updated_utc": "2026-12-20T13:44:00Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -128436,7 +128436,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:35Z",
+    "price_updated_utc": "2026-12-20T13:44:01Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -128945,7 +128945,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:36Z",
+    "price_updated_utc": "2026-12-20T13:44:03Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -129553,7 +129553,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:37Z",
+    "price_updated_utc": "2026-12-20T13:44:04Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -130127,7 +130127,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:38Z",
+    "price_updated_utc": "2026-12-20T13:44:06Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -130549,7 +130549,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:40Z",
+    "price_updated_utc": "2026-12-20T13:44:09Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -131029,7 +131029,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:41Z",
+    "price_updated_utc": "2026-12-20T13:44:10Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -131653,7 +131653,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:42Z",
+    "price_updated_utc": "2026-12-20T13:44:11Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -132269,7 +132269,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:43Z",
+    "price_updated_utc": "2026-12-20T13:44:12Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -132850,7 +132850,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:44Z",
+    "price_updated_utc": "2026-12-20T13:44:13Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -133347,7 +133347,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:45Z",
+    "price_updated_utc": "2026-12-20T13:44:14Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -133882,7 +133882,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:47Z",
+    "price_updated_utc": "2026-12-20T13:44:15Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -134446,7 +134446,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:48Z",
+    "price_updated_utc": "2026-12-20T13:44:17Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -134979,7 +134979,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:49Z",
+    "price_updated_utc": "2026-12-20T13:44:18Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -135565,7 +135565,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:50Z",
+    "price_updated_utc": "2026-12-20T13:44:20Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -136183,7 +136183,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:51Z",
+    "price_updated_utc": "2026-12-20T13:44:21Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -136863,7 +136863,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:52Z",
+    "price_updated_utc": "2026-12-20T13:44:22Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -137393,7 +137393,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:54Z",
+    "price_updated_utc": "2026-12-20T13:44:25Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -137978,7 +137978,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:55Z",
+    "price_updated_utc": "2026-12-20T13:44:26Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -138523,7 +138523,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:56Z",
+    "price_updated_utc": "2026-12-20T13:44:27Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -138829,7 +138829,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:57Z",
+    "price_updated_utc": "2026-12-20T13:44:29Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -139438,7 +139438,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:58Z",
+    "price_updated_utc": "2026-12-20T13:44:30Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -139827,7 +139827,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:33:59Z",
+    "price_updated_utc": "2026-12-20T13:44:31Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -140445,7 +140445,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:02Z",
+    "price_updated_utc": "2026-12-20T13:44:32Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -140898,7 +140898,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:03Z",
+    "price_updated_utc": "2026-12-20T13:44:33Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -141368,7 +141368,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:04Z",
+    "price_updated_utc": "2026-12-20T13:44:35Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -141720,7 +141720,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:05Z",
+    "price_updated_utc": "2026-12-20T13:44:36Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -142242,7 +142242,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:06Z",
+    "price_updated_utc": "2026-12-20T13:44:38Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -142858,7 +142858,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:07Z",
+    "price_updated_utc": "2026-12-20T13:44:40Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -143391,7 +143391,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:09Z",
+    "price_updated_utc": "2026-12-20T13:44:42Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -143974,7 +143974,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:10Z",
+    "price_updated_utc": "2026-12-20T13:44:43Z",
     "years": [
       "FY2015",
       "FY2016",
@@ -145022,7 +145022,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:11Z",
+    "price_updated_utc": "2026-12-20T13:44:44Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -145446,7 +145446,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:12Z",
+    "price_updated_utc": "2026-12-20T13:44:45Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -145960,7 +145960,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:13Z",
+    "price_updated_utc": "2026-12-20T13:44:47Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -146426,7 +146426,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:14Z",
+    "price_updated_utc": "2026-12-20T13:44:49Z",
     "years": [
       "FY2015",
       "FY2016",
@@ -147052,7 +147052,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:15Z",
+    "price_updated_utc": "2026-12-20T13:44:50Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -147670,7 +147670,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:16Z",
+    "price_updated_utc": "2026-12-20T13:44:51Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -148156,7 +148156,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:17Z",
+    "price_updated_utc": "2026-12-20T13:44:52Z",
     "years": [
       "FY2018",
       "FY2019",
@@ -148688,7 +148688,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:19Z",
+    "price_updated_utc": "2026-12-20T13:44:54Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -149280,7 +149280,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:20Z",
+    "price_updated_utc": "2026-12-20T13:44:55Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -149624,7 +149624,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:21Z",
+    "price_updated_utc": "2026-12-20T13:44:57Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -150227,7 +150227,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:22Z",
+    "price_updated_utc": "2026-12-20T13:44:58Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -150834,7 +150834,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:24Z",
+    "price_updated_utc": "2026-12-20T13:45:00Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -151450,7 +151450,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:25Z",
+    "price_updated_utc": "2026-12-20T13:45:01Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -152032,7 +152032,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:26Z",
+    "price_updated_utc": "2026-12-20T13:45:03Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -152573,7 +152573,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:27Z",
+    "price_updated_utc": "2026-12-20T13:45:04Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -153008,7 +153008,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:28Z",
+    "price_updated_utc": "2026-12-20T13:45:05Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -153471,7 +153471,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:29Z",
+    "price_updated_utc": "2026-12-20T13:45:06Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -154026,7 +154026,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:30Z",
+    "price_updated_utc": "2026-12-20T13:45:09Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -154461,7 +154461,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:31Z",
+    "price_updated_utc": "2026-12-20T13:45:10Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -154996,7 +154996,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:32Z",
+    "price_updated_utc": "2026-12-20T13:45:11Z",
     "years": [
       "FY2010",
       "FY2011",
@@ -155376,7 +155376,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:33Z",
+    "price_updated_utc": "2026-12-20T13:45:12Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -155864,7 +155864,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:34Z",
+    "price_updated_utc": "2026-12-20T13:45:13Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -156431,7 +156431,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:35Z",
+    "price_updated_utc": "2026-12-20T13:45:15Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -156994,7 +156994,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:36Z",
+    "price_updated_utc": "2026-12-20T13:45:17Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -157674,7 +157674,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:37Z",
+    "price_updated_utc": "2026-12-20T13:45:19Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -158320,7 +158320,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:38Z",
+    "price_updated_utc": "2026-12-20T13:45:20Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -158872,7 +158872,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:39Z",
+    "price_updated_utc": "2026-12-20T13:45:21Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -159385,7 +159385,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:40Z",
+    "price_updated_utc": "2026-12-20T13:45:23Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -160023,7 +160023,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:42Z",
+    "price_updated_utc": "2026-12-20T13:45:24Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -160563,7 +160563,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:44Z",
+    "price_updated_utc": "2026-12-20T13:45:25Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -160947,7 +160947,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:45Z",
+    "price_updated_utc": "2026-12-20T13:45:26Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -161553,7 +161553,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:46Z",
+    "price_updated_utc": "2026-12-20T13:45:27Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -162105,7 +162105,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:47Z",
+    "price_updated_utc": "2026-12-20T13:45:29Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -162757,7 +162757,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:48Z",
+    "price_updated_utc": "2026-12-20T13:45:32Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -163420,7 +163420,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:50Z",
+    "price_updated_utc": "2026-12-20T13:45:33Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -163978,7 +163978,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:51Z",
+    "price_updated_utc": "2026-12-20T13:45:34Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -164560,7 +164560,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:52Z",
+    "price_updated_utc": "2026-12-20T13:45:35Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -165229,7 +165229,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:53Z",
+    "price_updated_utc": "2026-12-20T13:45:37Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -165760,7 +165760,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:54Z",
+    "price_updated_utc": "2026-12-20T13:45:39Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -166217,7 +166217,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:55Z",
+    "price_updated_utc": "2026-12-20T13:45:41Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -166753,7 +166753,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:57Z",
+    "price_updated_utc": "2026-12-20T13:45:42Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -167243,7 +167243,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:58Z",
+    "price_updated_utc": "2026-12-20T13:45:43Z",
     "years": [
       "FY2018",
       "FY2019",
@@ -167714,7 +167714,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:34:59Z",
+    "price_updated_utc": "2026-12-20T13:45:45Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -168338,7 +168338,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:00Z",
+    "price_updated_utc": "2026-12-20T13:45:46Z",
     "years": [
       "FY2022",
       "FY2023",
@@ -168796,7 +168796,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:01Z",
+    "price_updated_utc": "2026-12-20T13:45:48Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -169114,7 +169114,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:02Z",
+    "price_updated_utc": "2026-12-20T13:45:50Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -169754,7 +169754,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:05Z",
+    "price_updated_utc": "2026-12-20T13:45:53Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -170434,7 +170434,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:06Z",
+    "price_updated_utc": "2026-12-20T13:45:54Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -171091,7 +171091,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:08Z",
+    "price_updated_utc": "2026-12-20T13:45:55Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -171544,7 +171544,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:10Z",
+    "price_updated_utc": "2026-12-20T13:45:57Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -172018,7 +172018,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:11Z",
+    "price_updated_utc": "2026-12-20T13:45:58Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -172571,7 +172571,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:14Z",
+    "price_updated_utc": "2026-12-20T13:46:00Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -173051,7 +173051,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:15Z",
+    "price_updated_utc": "2026-12-20T13:46:02Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -173699,7 +173699,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:18Z",
+    "price_updated_utc": "2026-12-20T13:46:03Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -174340,7 +174340,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:19Z",
+    "price_updated_utc": "2026-12-20T13:46:05Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -174730,7 +174730,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:20Z",
+    "price_updated_utc": "2026-12-20T13:46:07Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -175227,7 +175227,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:22Z",
+    "price_updated_utc": "2026-12-20T13:46:08Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -175873,7 +175873,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:24Z",
+    "price_updated_utc": "2026-12-20T13:46:10Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -176425,7 +176425,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:26Z",
+    "price_updated_utc": "2026-12-20T13:46:11Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -176933,7 +176933,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:27Z",
+    "price_updated_utc": "2026-12-20T13:46:13Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -177574,7 +177574,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:28Z",
+    "price_updated_utc": "2026-12-20T13:46:14Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -178237,7 +178237,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:29Z",
+    "price_updated_utc": "2026-12-20T13:46:15Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -178883,7 +178883,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:30Z",
+    "price_updated_utc": "2026-12-20T13:46:17Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -179448,7 +179448,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:31Z",
+    "price_updated_utc": "2026-12-20T13:46:18Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -180118,7 +180118,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:32Z",
+    "price_updated_utc": "2026-12-20T13:46:20Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -180480,7 +180480,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:34Z",
+    "price_updated_utc": "2026-12-20T13:46:21Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -180926,7 +180926,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:35Z",
+    "price_updated_utc": "2026-12-20T13:46:22Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -181600,7 +181600,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:36Z",
+    "price_updated_utc": "2026-12-20T13:46:23Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -181995,7 +181995,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:37Z",
+    "price_updated_utc": "2026-12-20T13:46:25Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -182437,7 +182437,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:38Z",
+    "price_updated_utc": "2026-12-20T13:46:26Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -182879,7 +182879,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:39Z",
+    "price_updated_utc": "2026-12-20T13:46:27Z",
     "years": [
       "FY2015",
       "FY2016",
@@ -183494,7 +183494,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:40Z",
+    "price_updated_utc": "2026-12-20T13:46:28Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -183801,7 +183801,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:42Z",
+    "price_updated_utc": "2026-12-20T13:46:29Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -184264,7 +184264,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:43Z",
+    "price_updated_utc": "2026-12-20T13:46:31Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -184888,7 +184888,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:44Z",
+    "price_updated_utc": "2026-12-20T13:46:32Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -185418,7 +185418,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:45Z",
+    "price_updated_utc": "2026-12-20T13:46:33Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -186098,7 +186098,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:46Z",
+    "price_updated_utc": "2026-12-20T13:46:34Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -186612,7 +186612,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:48Z",
+    "price_updated_utc": "2026-12-20T13:46:35Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -187264,7 +187264,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:49Z",
+    "price_updated_utc": "2026-12-20T13:46:36Z",
     "years": [
       "FY2020",
       "FY2021",
@@ -187734,7 +187734,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:50Z",
+    "price_updated_utc": "2026-12-20T13:46:38Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -188225,7 +188225,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:51Z",
+    "price_updated_utc": "2026-12-20T13:46:40Z",
     "years": [
       "FY2016",
       "FY2018",
@@ -188857,7 +188857,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:52Z",
+    "price_updated_utc": "2026-12-20T13:46:41Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -189410,7 +189410,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:54Z",
+    "price_updated_utc": "2026-12-20T13:46:42Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -190028,7 +190028,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:55Z",
+    "price_updated_utc": "2026-12-20T13:46:43Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -190428,7 +190428,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:56Z",
+    "price_updated_utc": "2026-12-20T13:46:45Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -190969,7 +190969,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:58Z",
+    "price_updated_utc": "2026-12-20T13:46:47Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -191582,7 +191582,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:01Z",
+    "price_updated_utc": "2026-12-20T13:46:48Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -192228,7 +192228,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:02Z",
+    "price_updated_utc": "2026-12-20T13:46:50Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -192724,7 +192724,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:03Z",
+    "price_updated_utc": "2026-12-20T13:46:51Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -193094,7 +193094,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:05Z",
+    "price_updated_utc": "2026-12-20T13:46:53Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -193658,7 +193658,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:06Z",
+    "price_updated_utc": "2026-12-20T13:46:55Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -194014,7 +194014,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:07Z",
+    "price_updated_utc": "2026-12-20T13:46:57Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -194594,7 +194594,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:09Z",
+    "price_updated_utc": "2026-12-20T13:46:58Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -194985,7 +194985,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:10Z",
+    "price_updated_utc": "2026-12-20T13:46:59Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -195631,7 +195631,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:11Z",
+    "price_updated_utc": "2026-12-20T13:47:01Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -196008,7 +196008,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:12Z",
+    "price_updated_utc": "2026-12-20T13:47:02Z",
     "years": [
       "FY2020",
       "FY2021",
@@ -196457,7 +196457,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:13Z",
+    "price_updated_utc": "2026-12-20T13:47:03Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -197018,7 +197018,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:16Z",
+    "price_updated_utc": "2026-12-20T13:47:04Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -197312,7 +197312,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:17Z",
+    "price_updated_utc": "2026-12-20T13:47:05Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -197897,7 +197897,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:19Z",
+    "price_updated_utc": "2026-12-20T13:47:06Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -198498,7 +198498,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:20Z",
+    "price_updated_utc": "2026-12-20T13:47:07Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -199140,7 +199140,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:22Z",
+    "price_updated_utc": "2026-12-20T13:47:09Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -199709,7 +199709,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:23Z",
+    "price_updated_utc": "2026-12-20T13:47:10Z",
     "years": [
       "FY2012",
       "FY2013",
@@ -200267,7 +200267,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:24Z",
+    "price_updated_utc": "2026-12-20T13:47:11Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -200584,7 +200584,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:25Z",
+    "price_updated_utc": "2026-12-20T13:47:12Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -201035,7 +201035,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:26Z",
+    "price_updated_utc": "2026-12-20T13:47:14Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -201353,7 +201353,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:27Z",
+    "price_updated_utc": "2026-12-20T13:47:16Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -202033,7 +202033,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:28Z",
+    "price_updated_utc": "2026-12-20T13:47:17Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -202593,7 +202593,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:29Z",
+    "price_updated_utc": "2026-12-20T13:47:19Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -203217,7 +203217,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:31Z",
+    "price_updated_utc": "2026-12-20T13:47:21Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -203863,7 +203863,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:32Z",
+    "price_updated_utc": "2026-12-20T13:47:22Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -204281,7 +204281,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:33Z",
+    "price_updated_utc": "2026-12-20T13:47:23Z",
     "years": [
       "FY2024",
       "FY2025"
@@ -204575,7 +204575,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:34Z",
+    "price_updated_utc": "2026-12-20T13:47:24Z",
     "years": [
       "FY2013",
       "FY2014",
@@ -204948,7 +204948,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:35Z",
+    "price_updated_utc": "2026-12-20T13:47:25Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -205548,7 +205548,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:36Z",
+    "price_updated_utc": "2026-12-20T13:47:27Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -205889,7 +205889,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:38Z",
+    "price_updated_utc": "2026-12-20T13:47:28Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -206308,7 +206308,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:39Z",
+    "price_updated_utc": "2026-12-20T13:47:29Z",
     "years": [
       "FY2021",
       "FY2022",
@@ -206764,7 +206764,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:40Z",
+    "price_updated_utc": "2026-12-20T13:47:30Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -207393,7 +207393,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:42Z",
+    "price_updated_utc": "2026-12-20T13:47:31Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -208073,7 +208073,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:43Z",
+    "price_updated_utc": "2026-12-20T13:47:32Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -208743,7 +208743,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:45Z",
+    "price_updated_utc": "2026-12-20T13:47:34Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -209328,7 +209328,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:46Z",
+    "price_updated_utc": "2026-12-20T13:47:35Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -209966,7 +209966,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:47Z",
+    "price_updated_utc": "2026-12-20T13:47:36Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -210590,7 +210590,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:48Z",
+    "price_updated_utc": "2026-12-20T13:47:37Z",
     "years": [
       "FY2015",
       "FY2017",
@@ -211081,7 +211081,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:50Z",
+    "price_updated_utc": "2026-12-20T13:47:39Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -211688,7 +211688,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:52Z",
+    "price_updated_utc": "2026-12-20T13:47:40Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -212368,7 +212368,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:53Z",
+    "price_updated_utc": "2026-12-20T13:47:42Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -212960,7 +212960,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:54Z",
+    "price_updated_utc": "2026-12-20T13:47:43Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -213558,7 +213558,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:55Z",
+    "price_updated_utc": "2026-12-20T13:47:44Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -213988,7 +213988,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:57Z",
+    "price_updated_utc": "2026-12-20T13:47:45Z",
     "years": [
       "FY2015",
       "FY2016",
@@ -214472,7 +214472,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:58Z",
+    "price_updated_utc": "2026-12-20T13:47:46Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -215059,7 +215059,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:59Z",
+    "price_updated_utc": "2026-12-20T13:47:47Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -215557,7 +215557,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:00Z",
+    "price_updated_utc": "2026-12-20T13:47:48Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -216086,7 +216086,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:01Z",
+    "price_updated_utc": "2026-12-20T13:47:50Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -216724,7 +216724,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:03Z",
+    "price_updated_utc": "2026-12-20T13:47:51Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -217260,7 +217260,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:04Z",
+    "price_updated_utc": "2026-12-20T13:47:52Z",
     "years": [
       "FY2025",
       "FY2026"
@@ -217618,7 +217618,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:05Z",
+    "price_updated_utc": "2026-12-20T13:47:53Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -218298,7 +218298,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:06Z",
+    "price_updated_utc": "2026-12-20T13:47:54Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -218759,7 +218759,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:07Z",
+    "price_updated_utc": "2026-12-20T13:47:55Z",
     "years": [
       "FY2024",
       "FY2025"
@@ -219176,7 +219176,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:09Z",
+    "price_updated_utc": "2026-12-20T13:47:56Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -219622,7 +219622,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:10Z",
+    "price_updated_utc": "2026-12-20T13:47:57Z",
     "years": [
       "FY2015",
       "FY2016",
@@ -220145,7 +220145,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:11Z",
+    "price_updated_utc": "2026-12-20T13:47:59Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -220585,7 +220585,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:12Z",
+    "price_updated_utc": "2026-12-20T13:48:00Z",
     "years": [
       "FY2019",
       "FY2020",
@@ -221203,7 +221203,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:13Z",
+    "price_updated_utc": "2026-12-20T13:48:01Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -221861,7 +221861,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:14Z",
+    "price_updated_utc": "2026-12-20T13:48:03Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -222223,7 +222223,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:16Z",
+    "price_updated_utc": "2026-12-20T13:48:04Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -222869,7 +222869,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:17Z",
+    "price_updated_utc": "2026-12-20T13:48:05Z",
     "years": [
       "FY2015",
       "FY2016",
@@ -223470,7 +223470,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:18Z",
+    "price_updated_utc": "2026-12-20T13:48:07Z",
     "years": [
       "FY2024",
       "FY2025"
@@ -223791,7 +223791,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:19Z",
+    "price_updated_utc": "2026-12-20T13:48:08Z",
     "years": [
       "FY2015",
       "FY2016",
@@ -224416,7 +224416,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:20Z",
+    "price_updated_utc": "2026-12-20T13:48:10Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -224956,7 +224956,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:21Z",
+    "price_updated_utc": "2026-12-20T13:48:11Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -225257,7 +225257,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:23Z",
+    "price_updated_utc": "2026-12-20T13:48:13Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -226382,7 +226382,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:25Z",
+    "price_updated_utc": "2026-12-20T13:48:15Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -226846,7 +226846,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:26Z",
+    "price_updated_utc": "2026-12-20T13:48:17Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -227498,7 +227498,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:27Z",
+    "price_updated_utc": "2026-12-20T13:48:19Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -228667,7 +228667,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:28Z",
+    "price_updated_utc": "2026-12-20T13:48:20Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -229228,7 +229228,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:29Z",
+    "price_updated_utc": "2026-12-20T13:48:21Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -229817,7 +229817,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:31Z",
+    "price_updated_utc": "2026-12-20T13:48:23Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -230220,7 +230220,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:32Z",
+    "price_updated_utc": "2026-12-20T13:48:24Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -230796,7 +230796,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:34Z",
+    "price_updated_utc": "2026-12-20T13:48:25Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -231359,7 +231359,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:35Z",
+    "price_updated_utc": "2026-12-20T13:48:26Z",
     "years": [
       "FY2023",
       "FY2024",
@@ -231706,7 +231706,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:37Z",
+    "price_updated_utc": "2026-12-20T13:48:28Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -232301,7 +232301,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:38Z",
+    "price_updated_utc": "2026-12-20T13:48:29Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -232919,7 +232919,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:40Z",
+    "price_updated_utc": "2026-12-20T13:48:31Z",
     "years": [
       "FY2020",
       "FY2021",
@@ -233301,7 +233301,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:41Z",
+    "price_updated_utc": "2026-12-20T13:48:32Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -233959,7 +233959,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:42Z",
+    "price_updated_utc": "2026-12-20T13:48:33Z",
     "years": [
       "FY2015",
       "FY2016",
@@ -234594,7 +234594,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:45Z",
+    "price_updated_utc": "2026-12-20T13:48:35Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -235274,7 +235274,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:47Z",
+    "price_updated_utc": "2026-12-20T13:48:37Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -235714,7 +235714,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:48Z",
+    "price_updated_utc": "2026-12-20T13:48:38Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -236003,7 +236003,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:49Z",
+    "price_updated_utc": "2026-12-20T13:48:40Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -236570,7 +236570,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:50Z",
+    "price_updated_utc": "2026-12-20T13:48:41Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -237137,7 +237137,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:52Z",
+    "price_updated_utc": "2026-12-20T13:48:43Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -237645,7 +237645,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:53Z",
+    "price_updated_utc": "2026-12-20T13:48:44Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -238158,7 +238158,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:54Z",
+    "price_updated_utc": "2026-12-20T13:48:46Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -238821,7 +238821,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:56Z",
+    "price_updated_utc": "2026-12-20T13:48:47Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -239412,7 +239412,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:57Z",
+    "price_updated_utc": "2026-12-20T13:48:48Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -239835,7 +239835,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:58Z",
+    "price_updated_utc": "2026-12-20T13:48:50Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -240451,7 +240451,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:59Z",
+    "price_updated_utc": "2026-12-20T13:48:51Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -241033,7 +241033,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:00Z",
+    "price_updated_utc": "2026-12-20T13:48:52Z",
     "years": [
       "FY2019",
       "FY2020",
@@ -241586,7 +241586,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:01Z",
+    "price_updated_utc": "2026-12-20T13:48:53Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -242109,7 +242109,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:02Z",
+    "price_updated_utc": "2026-12-20T13:48:54Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -242654,7 +242654,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:03Z",
+    "price_updated_utc": "2026-12-20T13:48:56Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -243221,7 +243221,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:04Z",
+    "price_updated_utc": "2026-12-20T13:48:57Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -243773,7 +243773,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:06Z",
+    "price_updated_utc": "2026-12-20T13:48:59Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -244231,7 +244231,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:07Z",
+    "price_updated_utc": "2026-12-20T13:49:00Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -244773,7 +244773,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:08Z",
+    "price_updated_utc": "2026-12-20T13:49:02Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -245294,7 +245294,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:09Z",
+    "price_updated_utc": "2026-12-20T13:49:03Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -245617,7 +245617,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:10Z",
+    "price_updated_utc": "2026-12-20T13:49:04Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -246118,7 +246118,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:11Z",
+    "price_updated_utc": "2026-12-20T13:49:05Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -246605,7 +246605,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:12Z",
+    "price_updated_utc": "2026-12-20T13:49:06Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -247037,7 +247037,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:14Z",
+    "price_updated_utc": "2026-12-20T13:49:08Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -247394,7 +247394,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:15Z",
+    "price_updated_utc": "2026-12-20T13:49:09Z",
     "years": [
       "FY2023",
       "FY2024",
@@ -247841,7 +247841,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:16Z",
+    "price_updated_utc": "2026-12-20T13:49:10Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -248499,7 +248499,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:18Z",
+    "price_updated_utc": "2026-12-20T13:49:12Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -248947,7 +248947,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:19Z",
+    "price_updated_utc": "2026-12-20T13:49:14Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -249410,7 +249410,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:20Z",
+    "price_updated_utc": "2026-12-20T13:49:15Z",
     "years": [
       "FY2018",
       "FY2019",
@@ -249993,7 +249993,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:22Z",
+    "price_updated_utc": "2026-12-20T13:49:17Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -250622,7 +250622,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:23Z",
+    "price_updated_utc": "2026-12-20T13:49:18Z",
     "years": [
       "FY2018",
       "FY2019",
@@ -251190,7 +251190,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:24Z",
+    "price_updated_utc": "2026-12-20T13:49:19Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -251565,7 +251565,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:26Z",
+    "price_updated_utc": "2026-12-20T13:49:21Z",
     "years": [
       "FY2019",
       "FY2020",
@@ -252146,7 +252146,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:27Z",
+    "price_updated_utc": "2026-12-20T13:49:22Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -252597,7 +252597,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:28Z",
+    "price_updated_utc": "2026-12-20T13:49:24Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -253195,7 +253195,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:30Z",
+    "price_updated_utc": "2026-12-20T13:49:25Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -254298,7 +254298,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:32Z",
+    "price_updated_utc": "2026-12-20T13:49:26Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -254865,7 +254865,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:33Z",
+    "price_updated_utc": "2026-12-20T13:49:27Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -255529,7 +255529,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:34Z",
+    "price_updated_utc": "2026-12-20T13:49:28Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -256153,7 +256153,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:36Z",
+    "price_updated_utc": "2026-12-20T13:49:30Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -256493,7 +256493,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:39Z",
+    "price_updated_utc": "2026-12-20T13:49:31Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -256828,7 +256828,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:40Z",
+    "price_updated_utc": "2026-12-20T13:49:32Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -257361,7 +257361,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:42Z",
+    "price_updated_utc": "2026-12-20T13:49:33Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -257812,7 +257812,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:43Z",
+    "price_updated_utc": "2026-12-20T13:49:35Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -258398,7 +258398,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:45Z",
+    "price_updated_utc": "2026-12-20T13:49:36Z",
     "years": [
       "FY2014",
       "FY2015",
@@ -258773,7 +258773,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:46Z",
+    "price_updated_utc": "2026-12-20T13:49:37Z",
     "years": [
       "FY2015",
       "FY2016",
@@ -259372,7 +259372,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:47Z",
+    "price_updated_utc": "2026-12-20T13:49:38Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -260052,7 +260052,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:48Z",
+    "price_updated_utc": "2026-12-20T13:49:39Z",
     "years": [
       "FY2014",
       "FY2015",
@@ -260587,7 +260587,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:50Z",
+    "price_updated_utc": "2026-12-20T13:49:41Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -261251,7 +261251,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:51Z",
+    "price_updated_utc": "2026-12-20T13:49:42Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -261809,7 +261809,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:52Z",
+    "price_updated_utc": "2026-12-20T13:49:44Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -262367,7 +262367,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:55Z",
+    "price_updated_utc": "2026-12-20T13:49:47Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -263041,7 +263041,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:56Z",
+    "price_updated_utc": "2026-12-20T13:49:48Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -263692,7 +263692,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:58Z",
+    "price_updated_utc": "2026-12-20T13:49:49Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -264202,7 +264202,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:39:00Z",
+    "price_updated_utc": "2026-12-20T13:49:50Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -264825,7 +264825,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:39:01Z",
+    "price_updated_utc": "2026-12-20T13:49:51Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -265416,7 +265416,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:39:02Z",
+    "price_updated_utc": "2026-12-20T13:49:52Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -265935,7 +265935,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:31Z",
+    "price_updated_utc": "2026-12-20T13:39:19Z",
     "years": [
       "FY2024",
       "FY2025",
@@ -266223,7 +266223,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:32Z",
+    "price_updated_utc": "2026-12-20T13:39:20Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -266830,7 +266830,7 @@
     "price_currency": "USD",
     "exchange": null,
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:51Z",
+    "price_updated_utc": "2026-12-20T13:39:41Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -267416,7 +267416,7 @@
     "price_currency": "USD",
     "exchange": null,
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:29:59Z",
+    "price_updated_utc": "2026-12-20T13:39:54Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -267765,7 +267765,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:13Z",
+    "price_updated_utc": "2026-12-20T13:40:13Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -267999,7 +267999,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:31:33Z",
+    "price_updated_utc": "2026-12-20T13:41:44Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -268374,7 +268374,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:15Z",
+    "price_updated_utc": "2026-12-20T13:42:35Z",
     "years": [
       "FY2024",
       "FY2025"
@@ -268506,7 +268506,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:12Z",
+    "price_updated_utc": "2026-12-20T13:45:59Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -269023,7 +269023,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:35:57Z",
+    "price_updated_utc": "2026-12-20T13:46:46Z",
     "years": [
       "FY2018",
       "FY2019",
@@ -269393,7 +269393,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:37:43Z",
+    "price_updated_utc": "2026-12-20T13:48:34Z",
     "years": [
       "FY2017",
       "FY2018",
@@ -269595,7 +269595,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:38:54Z",
+    "price_updated_utc": "2026-12-20T13:49:45Z",
     "years": [
       "FY2016",
       "FY2017",
@@ -270087,7 +270087,7 @@
     "price_currency": "USD",
     "exchange": "NMS",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:30:54Z",
+    "price_updated_utc": "2026-12-20T13:40:59Z",
     "years": [
       "FY2025"
     ],
@@ -270368,7 +270368,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:32:13Z",
+    "price_updated_utc": "2026-12-20T13:42:32Z",
     "years": [
       "FY2026"
     ],
@@ -270769,7 +270769,7 @@
     "price_currency": "USD",
     "exchange": "NYQ",
     "price_source": "Yahoo Finance chart endpoint",
-    "price_updated_utc": "2026-12-19T13:36:30Z",
+    "price_updated_utc": "2026-12-20T13:47:20Z",
     "years": [
       "FY2025"
     ],
