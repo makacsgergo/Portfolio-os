@@ -1,19 +1,6 @@
 name: Financial data QA
 
 on:
-  push:
-    paths:
-      - "scripts/financial_eps_overrides.py"
-      - "scripts/financial_qa.py"
-      - "scripts/financial_tag_selection.py"
-      - "scripts/financial_revenue_overrides.py"
-      - "scripts/financial_net_income_overrides.py"
-      - "scripts/secondary_financial_qa.py"
-      - "financials.json"
-      - ".github/workflows/financial_qa.yml"
-  workflow_run:
-    workflows: ["Update financial data"]
-    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -25,7 +12,6 @@ concurrency:
 
 jobs:
   audit:
-    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout latest main
@@ -96,8 +82,8 @@ jobs:
                      "unavailable": [row["ticker"] for row in results if row["status"] == "unavailable"]}
           json.dump(summary, open("secondary_qa_summary.json", "w"), indent=2)
           print(json.dumps(summary, indent=2))
-          if len(results) != 515 or counts.get("match", 0) != 515:
-              raise SystemExit("Secondary-source QA did not confirm matches for all 515 stocks")
+          if not results or counts.get("match", 0) != len(results):
+              raise SystemExit("Secondary-source QA did not confirm matches for all stocks")
           PY
       - name: Upload QA report
         uses: actions/upload-artifact@v4

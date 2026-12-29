@@ -4,7 +4,7 @@
     "S&P 500 constituent dataset",
     "Nasdaq-100 May 1 2026 + June 22 2026 rebalance"
   ],
-  "count": 515,
+  "count": 526,
   "stocks": [
     {
       "ticker": "A",
@@ -3095,6 +3095,72 @@
       "name": "Zoetis",
       "sector": "Health Care",
       "index": "S&P 500"
+    },
+    {
+      "ticker": "CRDO",
+      "name": "Credo Technology",
+      "sector": "Information Technology",
+      "index": "Watchlist"
+    },
+    {
+      "ticker": "OUST",
+      "name": "Ouster",
+      "sector": "Information Technology",
+      "index": "Watchlist"
+    },
+    {
+      "ticker": "GRAB",
+      "name": "Grab Holdings",
+      "sector": "Industrials",
+      "index": "Watchlist"
+    },
+    {
+      "ticker": "BN",
+      "name": "Brookfield Corporation",
+      "sector": "Financials",
+      "index": "Watchlist"
+    },
+    {
+      "ticker": "MP",
+      "name": "MP Materials",
+      "sector": "Materials",
+      "index": "Watchlist"
+    },
+    {
+      "ticker": "AVAV",
+      "name": "AeroVironment",
+      "sector": "Industrials",
+      "index": "Watchlist"
+    },
+    {
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile",
+      "sector": "Communication Services",
+      "index": "Watchlist"
+    },
+    {
+      "ticker": "USAR",
+      "name": "USA Rare Earth",
+      "sector": "Materials",
+      "index": "Watchlist"
+    },
+    {
+      "ticker": "TE",
+      "name": "T1 Energy",
+      "sector": "Industrials",
+      "index": "Watchlist"
+    },
+    {
+      "ticker": "ONDS",
+      "name": "Ondas",
+      "sector": "Information Technology",
+      "index": "Watchlist"
+    },
+    {
+      "ticker": "RDW",
+      "name": "Redwire",
+      "sector": "Industrials",
+      "index": "Watchlist"
     }
   ]
 }
