@@ -15,6 +15,10 @@ HEADERS = {"User-Agent": UA, "Accept-Encoding": "gzip, deflate"}
 CHART_URL = "https://query1.finance.yahoo.com/v8/finance/chart/{}?range=1y&interval=1d"
 
 
+# Index funds the site compares the portfolio with.
+BENCHMARKS = ["SPY", "QQQ"]
+
+
 def get_json(url):
     r = requests.get(url, headers=HEADERS, timeout=30)
     r.raise_for_status()
@@ -44,7 +48,7 @@ def get_daily_closes(ticker):
 
 def main():
     universe = json.loads(UNIVERSE.read_text())
-    tickers = sorted({x["ticker"].upper() for x in universe.get("stocks", [])})
+    tickers = sorted({x["ticker"].upper() for x in universe.get("stocks", [])} | set(BENCHMARKS))
     existing = json.loads(OUTPUT.read_text()) if OUTPUT.exists() else {}
     out_tickers = existing.get("tickers", {})
 

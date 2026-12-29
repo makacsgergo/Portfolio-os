@@ -129,7 +129,7 @@
     {
       "ticker": "ALAB",
       "name": "Astera Labs",
-      "sector": "",
+      "sector": "Information Technology",
       "index": "Nasdaq-100"
     },
     {
@@ -158,8 +158,8 @@
     },
     {
       "ticker": "ALNY",
-      "name": "ALNY",
-      "sector": "",
+      "name": "Alnylam Pharmaceuticals",
+      "sector": "Health Care",
       "index": "Nasdaq-100"
     },
     {
@@ -278,14 +278,14 @@
     },
     {
       "ticker": "ARM",
-      "name": "ARM",
-      "sector": "",
+      "name": "Arm Holdings",
+      "sector": "Information Technology",
       "index": "Nasdaq-100"
     },
     {
       "ticker": "ASML",
-      "name": "ASML",
-      "sector": "",
+      "name": "ASML Holding",
+      "sector": "Information Technology",
       "index": "Nasdaq-100"
     },
     {
@@ -512,8 +512,8 @@
     },
     {
       "ticker": "CCEP",
-      "name": "CCEP",
-      "sector": "",
+      "name": "Coca-Cola Europacific Partners",
+      "sector": "Consumer Staples",
       "index": "Nasdaq-100"
     },
     {
@@ -729,7 +729,7 @@
     {
       "ticker": "CRWV",
       "name": "CoreWeave",
-      "sector": "",
+      "sector": "Information Technology",
       "index": "Nasdaq-100"
     },
     {
@@ -932,8 +932,8 @@
     },
     {
       "ticker": "EA",
-      "name": "EA",
-      "sector": "",
+      "name": "Electronic Arts",
+      "sector": "Communication Services",
       "index": "Nasdaq-100"
     },
     {
@@ -1142,8 +1142,8 @@
     },
     {
       "ticker": "FER",
-      "name": "FER",
-      "sector": "",
+      "name": "Ferrovial",
+      "sector": "Industrials",
       "index": "Nasdaq-100"
     },
     {
@@ -1862,8 +1862,8 @@
     },
     {
       "ticker": "MELI",
-      "name": "MELI",
-      "sector": "",
+      "name": "MercadoLibre",
+      "sector": "Consumer Discretionary",
       "index": "Nasdaq-100"
     },
     {
@@ -1982,8 +1982,8 @@
     },
     {
       "ticker": "MSTR",
-      "name": "MSTR",
-      "sector": "",
+      "name": "Strategy",
+      "sector": "Information Technology",
       "index": "Nasdaq-100"
     },
     {
@@ -2007,7 +2007,7 @@
     {
       "ticker": "NBIS",
       "name": "Nebius Group",
-      "sector": "",
+      "sector": "Information Technology",
       "index": "Nasdaq-100"
     },
     {
@@ -2216,8 +2216,8 @@
     },
     {
       "ticker": "PDD",
-      "name": "PDD",
-      "sector": "",
+      "name": "PDD Holdings",
+      "sector": "Consumer Discretionary",
       "index": "Nasdaq-100"
     },
     {
@@ -2421,7 +2421,7 @@
     {
       "ticker": "RKLB",
       "name": "Rocket Lab",
-      "sector": "",
+      "sector": "Industrials",
       "index": "Nasdaq-100"
     },
     {
@@ -2498,8 +2498,8 @@
     },
     {
       "ticker": "SHOP",
-      "name": "SHOP",
-      "sector": "",
+      "name": "Shopify",
+      "sector": "Information Technology",
       "index": "Nasdaq-100"
     },
     {
@@ -2732,8 +2732,8 @@
     },
     {
       "ticker": "TRI",
-      "name": "TRI",
-      "sector": "",
+      "name": "Thomson Reuters",
+      "sector": "Industrials",
       "index": "Nasdaq-100"
     },
     {

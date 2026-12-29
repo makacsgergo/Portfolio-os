@@ -2,6 +2,7 @@ name: Update daily prices
 
 on:
   push:
+    branches: [main]
     paths:
       - "scripts/update_daily_prices.py"
       - ".github/workflows/daily-prices.yml"

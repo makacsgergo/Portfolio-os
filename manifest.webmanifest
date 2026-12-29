@@ -3,7 +3,7 @@
   "short_name": "Portfolio OS",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#eef3ef",
-  "theme_color": "#eef3ef",
-  "description": "Personal high-growth portfolio tracker"
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "description": "Personal portfolio tracker"
 }
