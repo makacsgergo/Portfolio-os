@@ -5,6 +5,7 @@ Personal portfolio and stock research site, hosted on GitHub Pages.
 - `index.html`, `app.css`: the page shell and styles.
 - `app.js`: pages, forms, import and backup.
 - `calc.js`: returns, risk and buy plan maths. Test it with `node --test tests/*.test.js`.
+- `practice.js`: order fees, the momentum paper portfolio and the trade journal. The same command tests it.
 - `charts.js`: chart drawing.
 - `research.js`: hand-written company notes.
 - `fonts/`: Schibsted Grotesk, under the Open Font License.
@@ -12,7 +13,8 @@ Personal portfolio and stock research site, hosted on GitHub Pages.
 When you change a script or the styles, raise the `?v=` numbers in `index.html` so browsers load the new version.
 
 - `universe.json`: the companies the site covers. Add a company here to get its prices and SEC financials.
-- `prices.json`: a year of daily closes, plus the SPY and QQQ funds used for comparison, updated on weekdays by `daily-prices.yml`.
+- `momentum.json`: the monthly top 20 for the paper portfolio, made by the price update. Published months are never changed.
+- `prices.json`: a year of daily closes, plus ten years of the SPY and QQQ funds used for comparison, updated on weekdays by `daily-prices.yml`.
 - `financials.json`: annual figures from SEC filings, updated daily by `financials.yml`.
 - `financial_qa.yml`: a manual data check. Run it from the Actions tab.
 

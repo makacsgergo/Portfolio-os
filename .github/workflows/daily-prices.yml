@@ -41,17 +41,17 @@ jobs:
         run: |
           git config user.name "portfolio-os-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add prices.json
+          git add prices.json momentum.json
           if git diff --cached --quiet; then
             echo "No price changes."
           else
             git commit -m "Update daily price history"
-            # prices.json may also have changed in a newer bot commit.
-            # Keep this freshly generated file, but rebuild the commit on top
+            # These files may also have changed in a newer bot commit.
+            # Keep the freshly generated files, but rebuild the commit on top
             # of current main so overlapping generated-data commits cannot conflict.
             git fetch origin main
             git reset --mixed origin/main
-            git add prices.json
+            git add prices.json momentum.json
             git commit -m "Update daily price history"
             git push
           fi

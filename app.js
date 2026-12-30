@@ -3,13 +3,15 @@
 const {esc,line,spark,shade,map,dumbbell,bars,scatter,columns,dateLabel}=Charts;
 const SEED=window.PORTFOLIO_SEED,KEY="portfolio_os_v2",THEME_KEY="portfolio_os_theme",CURRENCY_KEY="portfolio_os_currency";
 const CURRENCIES=["USD","EUR","GBP","HUF","CHF","JPY","CAD","AUD"];
-const PAGES={home:"Overview",holdings:"Holdings",analysis:"Analysis",plan:"Plan",stocks:"Stocks"};
+const PAGES={home:"Overview",holdings:"Holdings",analysis:"Analysis",plan:"Plan",practice:"Practice",stocks:"Stocks"};
 const RANGES={"1M":"1M","3M":"3M","6M":"6M",YTD:"This year","1Y":"1Y",ALL:"All"};
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const read=k=>{try{return localStorage.getItem(k)}catch{return null}};
 const write=(k,v)=>{try{localStorage.setItem(k,v);return true}catch{return false}};
 
 /* ---------- Saved data ---------- */
+// Revolut in Hungary: 0.25% with a 368 Ft minimum. The spread is an estimate. Percentages here are whole numbers.
+const FEES={pct:.25,min:368,spread:.05};
 function loadState(){
  let s;try{s=JSON.parse(read(KEY)||"null")}catch{s=null}
  return normalize(s||structuredClone(SEED));
@@ -17,6 +19,7 @@ function loadState(){
 function normalize(s){
  s.transactions=(s.transactions||[]).map(x=>{const{applied,...t}=x;return{...t,id:t.id||newId(),commission:t.commission??0}});
  s.watchlist=s.watchlist||[];s.allocation=s.allocation||[];s.manualPrices=s.manualPrices||{};
+ s.paper=s.paper||null;s.journal=s.journal||[];s.fees={...FEES,...s.fees};
  return s;
 }
 function newId(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
@@ -25,7 +28,7 @@ function save(){if(!demo&&!write(KEY,JSON.stringify(state)))toast("This browser 
 function changed(){save();cache.clear();render()}
 
 /* ---------- Market data ---------- */
-let prices=null,pricesFailed=false,financials={},finLoaded=false,universe=[],caps={},capsAsked=false,fx={USD:1};
+let prices=null,pricesFailed=false,momentum=null,financials={},finLoaded=false,universe=[],caps={},capsAsked=false,fx={USD:1};
 const cache=new Map();
 const memo=(k,f)=>{if(!cache.has(k))cache.set(k,f());return cache.get(k)};
 const getJson=async(url,o)=>{const r=await fetch(url,o);if(!r.ok)throw new Error(url+" "+r.status);return r.json()};
@@ -33,7 +36,8 @@ async function loadData(){
  getJson("universe.json",{cache:"no-cache"}).then(d=>{universe=d.stocks||[];cache.clear();render()}).catch(e=>console.error(e));
  loadFx();
  try{prices=await getJson("prices.json",{cache:"no-cache"})}catch(e){console.error(e);pricesFailed=true;prices={tickers:{}}}
- cache.clear();render();
+ try{momentum=await getJson("momentum.json",{cache:"no-cache"})}catch(e){console.warn("No momentum ranking yet",e)}
+ advancePaper();cache.clear();render();
  try{financials=await getJson("financials.json",{cache:"no-cache"});finLoaded=true;cache.clear();if(page==="stocks"||page==="analysis")render();if($("#sheet").open&&ui.sheet)openStock(ui.sheet,ui.sheetTab)}catch(e){console.error(e)}
 }
 async function loadFx(){
@@ -125,7 +129,7 @@ function facts(t){
 
 /* ---------- Page shell ---------- */
 let page="home";
-const ui={range:"ALL",bench:"sp",mode:"return",mapBy:"range",sort:"value",dir:-1,scope:"watch",sector:"",q:"",view:"table",stockSort:"cap",stockDir:-1,limit:60,move:-20,amount:"",sheet:null,sheetTab:"overview",sheetRange:"1Y",metric:"Revenue",years:10,edit:null,txLimit:15};
+const ui={range:"ALL",bench:"sp",mode:"return",mapBy:"range",sort:"value",dir:-1,scope:"watch",sector:"",q:"",view:"table",stockSort:"cap",stockDir:-1,limit:60,move:-20,amount:"",feeAmount:"",sheet:null,sheetTab:"overview",sheetRange:"1Y",metric:"Revenue",years:10,edit:null,txLimit:15};
 const draws=[];
 const chart=(fn,cls="",style="")=>{draws.push(fn);return `<div class="chart ${cls}" data-draw="${draws.length-1}" ${style?`style="${style}"`:""}></div>`};
 function drawAll(root=document){$$("[data-draw]",root).forEach(el=>{try{draws[el.dataset.draw]?.(el)}catch(e){console.error(e);el.textContent="This chart could not be drawn."}})}
@@ -140,11 +144,11 @@ function render(){
  $$("nav button").forEach(b=>b.dataset.page===page?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
  $("#currency").value=wantedCurrency();
  $("#demo").hidden=!demo;
- $("main").innerHTML=!prices?`<div class="loading">Loading prices…</div>`:(pricesFailed?`<p class="warn">Prices could not be loaded, so holdings are shown at your last trade price. Reload the page to try again.</p>`:"")+({home,holdings,analysis,plan,stocks})[page]();
+ $("main").innerHTML=!prices?`<div class="loading">Loading prices…</div>`:(pricesFailed?`<p class="warn">Prices could not be loaded, so holdings are shown at your last trade price. Reload the page to try again.</p>`:"")+({home,holdings,analysis,plan,practice,stocks})[page]();
  drawAll();
  const months=$(".months");if(months)months.parentNode.scrollLeft=1e4;
  if(!prices)return;
- updateStocks();drawBuy();drawWhatIf();
+ updateStocks();drawBuy();drawWhatIf();drawFee();
  if(page==="stocks")loadCaps();
 }
 function go(p){if(!PAGES[p])p="home";if(p===page)return render();page=p;history.replaceState(null,"","#"+p);render();scrollTo(0,0)}
@@ -292,6 +296,98 @@ function drawBuy(){
   const buy=amount&&r?r.buy:0;b.innerHTML=buy>0.005?`<b>${money(buy)}</b>`:"—";s.textContent=buy>0.005&&p?qty(buy/p):"—"});
 }
 const tickerList=()=>`<datalist id="tickers">${universe.map(u=>`<option value="${esc(u.ticker)}">${esc(u.name)}</option>`).join("")}</datalist>`;
+
+/* ---------- Practice ---------- */
+// The minimum fee is set in forints. 350 is only a stand-in until exchange rates load.
+const orderFee=()=>({pct:state.fees.pct/100,spread:state.fees.spread/100,min:state.fees.min/(fx.HUF||350)});
+const forint=x=>Math.round(x).toLocaleString("en-US")+" Ft";
+function advancePaper(){
+ if(demo||!state.paper||!momentum)return;
+ const p=Practice.update(state.paper,momentum,prices,orderFee());
+ if(p!==state.paper){state.paper=p;save()}
+}
+const longMonth=d=>new Date(d+"T12:00:00").toLocaleDateString("en-GB",{month:"long",year:"numeric"});
+function practice(){
+ return `<div class="lead"><h1>Try swing trading with pretend money.</h1><p>In my tests on past prices, nine of ten common swing strategies did worse than the S&amp;P 500 after Revolut's fees. Use this page to test ideas before any real money goes in.</p></div>
+ ${paperSection()}${feeSection()}${journalSection()}`;
+}
+function paperSection(){
+ const p=state.paper,m=momentum?.months?.at(-1),title="Momentum paper portfolio",sub="Holds 10 S&amp;P 500 stocks with the best 12-month return, not counting the latest month. Once a month it sells what has dropped out of the top 20 and refills from the top 10.";
+ if(!m)return section(title,sub,`<p class="muted">The first ranking arrives with the next price update.</p>`);
+ const ranks=`<details ${p?"":"open"}><summary>Ranking for ${longMonth(m.trade)}</summary><div class="scroll"><table class="short"><thead><tr><th>Stock</th><th>Place</th><th>12-month return</th></tr></thead><tbody>${m.ranks.slice(0,Practice.SLOTS).map((r,i)=>`<tr data-stock="${esc(r.ticker)}"><td>${link(r.ticker,`<b>${esc(r.ticker)}</b><small>${esc(nameOf(r.ticker))}</small>`)}</td><td>${i+1}</td><td class="${tone(r.ret)}">${spct(r.ret,0)}</td></tr>`).join("")}</tbody></table></div></details>`;
+ if(!p)return section(title,sub,`<form class="amount" id="startPaper"><label for="paperAmount">Pretend money</label><span><input id="paperAmount" name="amount" inputmode="decimal" autocomplete="off" placeholder="0"><b>${currency()}</b></span><button class="btn primary">Start</button></form>
+ <p class="note">In past tests this strategy fell by more than half at its worst, and a few big winners made most of the profit. It is not a buy list.</p>${ranks}`);
+ const last=p.log.at(-1),ret=last.value/p.capital-1,b=last.bench/p.capital-1,gap=(ret-b)*100,fees=p.trades.reduce((s,t)=>s+t.fee,0),rows=[...p.positions].sort((x,y)=>y.qty*y.last-x.qty*x.last);
+ const past=[...p.trades].reverse().slice(0,40);
+ return section(title,sub,`<p class="big ${tone(ret)}">${money(last.value)} <span>${spct(ret)} since ${dateLabel(p.start,true)}, ${Math.abs(gap)<.05?"level with":`${Math.abs(gap).toFixed(1)} points ${gap>0?"ahead of":"behind"}`} the S&amp;P 500</span></p>
+ ${p.log.length>1?`<div class="keys"><span><i class="stroke" style="background:var(--me)"></i>Paper portfolio</span><span><i class="stroke" style="background:var(--other)"></i>S&amp;P 500</span></div>`+chart(el=>line(el,{dates:p.log.map(x=>x.date),series:[{name:"Paper portfolio",color:"var(--me)",values:p.log.map(x=>x.value/p.capital-1),area:true},{name:"S&P 500",color:"var(--other)",values:p.log.map(x=>x.bench/p.capital-1),thin:true}],zero:true,height:260,fmt:spct,tickFmt:v=>pct(v,Math.abs(v*100-Math.round(v*100))>1e-6?1:0),label:"Paper portfolio return against the S&P 500"})):`<p class="muted">The chart starts after the next trading day.</p>`}
+ <dl class="figures">${figure("Started with",money(p.capital))}${figure("Fees so far",money(fees),`${pct(fees/p.capital)} of the starting money`)}${figure("S&amp;P 500 instead",money(last.bench),"Same money, one buying fee")}${figure("Deepest fall",pct(Calc.drawdown(p.log.map(x=>x.value)).worst),"Judge it after a year at the earliest")}</dl>
+ <div class="scroll"><table class="short"><thead><tr><th>Stock</th><th>Bought</th><th>Value</th><th>Return after buying fee</th></tr></thead><tbody>${rows.map(x=>`<tr data-stock="${esc(x.ticker)}"><td>${link(x.ticker,`<b>${esc(x.ticker)}</b><small>${esc(nameOf(x.ticker))}</small>`)}</td><td>${dateLabel(x.since,true)}</td><td>${money(x.qty*x.last)}</td><td class="${tone(x.qty*x.last-x.cost)}">${spct(x.qty*x.last/x.cost-1)}</td></tr>`).join("")}</tbody></table></div>
+ <details><summary>Pretend orders</summary><div class="scroll"><table class="short"><thead><tr><th>Date</th><th>Order</th><th>Value</th><th>Fee</th></tr></thead><tbody>${past.map(t=>`<tr><td>${dateLabel(t.date,true)}</td><td>${t.type==="BUY"?"Buy":"Sell"} ${esc(t.ticker)}</td><td>${money(t.qty*t.price)}</td><td>${money(t.fee)}</td></tr>`).join("")}</tbody></table></div></details>${ranks}
+ <p class="note">Changes happen on the first trading day of each month, at that day's close. Open the site at least once a year so no prices are missed. Dividends are left out on both sides.</p>`,`<button class="btn" data-do="stoppaper">Stop and clear</button>`);
+}
+function startPaper(f){
+ const amount=parseNumber(f.amount.value)/fx[currency()];
+ if(!(amount>0))return toast("Enter how much pretend money to start with.");
+ const p=Practice.start(amount,momentum,prices,orderFee());
+ if(!p)return toast("That is too little to buy anything after the minimum fee. Try a larger amount.");
+ state.paper=p;changed();toast("Paper portfolio started");
+}
+function stopPaper(){const old=state.paper;state.paper=null;changed();toast("Paper portfolio cleared","Undo",()=>{state.paper=old;changed()})}
+function feeSection(){
+ const f=state.fees,box=(k,label,unit)=>`<label>${label}<span class="pctin"><input type="number" min="0" step="any" value="${f[k]}" data-fee="${k}">${unit}</span></label>`;
+ return section("Fee check","What one trade costs, and how far the price must rise before you break even.",`<div class="amount"><label for="feeAmount">Size of the trade</label><span><input id="feeAmount" inputmode="decimal" autocomplete="off" placeholder="0" value="${esc(ui.feeAmount)}"><b>${currency()}</b></span></div><div id="fee"></div>
+ <details><summary>Fee settings</summary><div class="feeset">${box("pct","Commission","%")}${box("min","Smallest commission","Ft")}${box("spread","Estimated price gap","%")}</div><p class="note">The defaults are Revolut's fees in Hungary on most plans. They ignore the free orders you get each month and any currency exchange fee. The price gap is the small difference between buying and selling prices. The paper portfolio and journal use these settings too.</p></details>`);
+}
+function drawFee(){
+ const el=$("#fee");if(!el)return;
+ const v=Math.max(0,parseNumber(ui.feeAmount))/fx[currency()],fee=orderFee(),b=Practice.breakEven(v,fee),edge=state.fees.pct>0?state.fees.min/state.fees.pct*100:0;
+ const rule=edge?`<p class="note">The smallest commission applies to orders under ${forint(edge)}.</p>`:"";
+ el.innerHTML=b?`<dl class="figures">${figure("Buying costs",money(b.buy),pct(b.buy/v,2))}${figure("Selling costs",money(b.sell),"At the break-even price")}${figure("Price must rise",pct(b.rise,2),"Just to get your money back",b.rise>.02?"down":"")}</dl>${rule}`:rule;
+}
+/* Finished real trades held up to 90 days, and every pretend trade. */
+const SWING_DAYS=90;
+function journalRows(){
+ const spy=points("SPY"),fee=orderFee();
+ const real=Practice.roundTrips(state.transactions).filter(r=>!r.open&&Calc.daysBetween(r.from,r.to)<=SWING_DAYS).map(r=>({...r,kind:"Real",note:""}));
+ const fake=state.journal.map(j=>{const r=Practice.pretend(j,points(j.ticker)?.closes.at(-1),fee);return{id:j.id,ticker:j.ticker,from:j.buyDate,to:j.sellDate||null,cost:r.cost,value:r.value,open:!j.sellPrice,kind:"Pretend",note:j.note||""}});
+ return[...real,...fake].map(r=>{const ret=r.value==null?NaN:r.value/r.cost-1,index=(spy&&Practice.indexMove(spy,r.from,r.to))??NaN;return{...r,ret,index,gap:ret-index}}).sort((a,b)=>a.from<b.from?1:-1);
+}
+function journalSection(){
+ const rows=journalRows(),done=rows.filter(r=>!r.open&&Number.isFinite(r.gap)),avg=k=>done.reduce((s,r)=>s+r[k],0)/done.length,won=done.filter(r=>r.gap>0).length;
+ const add=`<button class="btn" data-do="addpretend">Add a pretend trade</button>`,sub=`Pretend trades, and real ones you sold within ${SWING_DAYS} days, next to what the S&amp;P 500 did over the same dates.`;
+ if(!rows.length)return section("Trade journal",sub,`<p class="muted">No trades yet. Write down why you would buy before you know how it turns out.</p>`,add);
+ return section("Trade journal",sub,`${done.length?`<p class="read">${won} of ${plural(done.length,"finished trade")} beat the index. The average trade returned ${spct(avg("ret"))} after fees, and the index ${spct(avg("index"))} over the same dates.</p>`:""}
+ <div class="scroll"><table class="journal"><thead><tr><th>Stock</th><th>Bought</th><th>Sold</th><th>Return after fees</th><th>S&amp;P 500</th><th>Difference</th><th>Reason</th></tr></thead><tbody>${rows.map(r=>`<tr ${r.id?`data-journal="${esc(r.id)}"`:`data-stock="${esc(r.ticker)}"`}><td>${r.id?`<button class="stock" data-journal="${esc(r.id)}"><b>${esc(r.ticker)}</b><small>Pretend</small></button>`:link(r.ticker,`<b>${esc(r.ticker)}</b><small>Real</small>`)}</td><td>${dateLabel(r.from,true)}</td><td>${r.open?"Still open":dateLabel(r.to,true)}</td><td class="${tone(r.ret)}">${spct(r.ret)}</td><td>${spct(r.index)}</td><td class="${tone(r.gap)}">${spct(r.gap)}</td><td class="why">${esc(r.note)}</td></tr>`).join("")}</tbody></table></div>
+ ${rows.some(r=>!Number.isFinite(r.index))?`<p class="note">A dash means there is no price for the stock or the index on those dates.</p>`:""}`,add);
+}
+function openPretend(id){
+ const x=state.journal.find(j=>j.id===id),v=x||{buyDate:today()};ui.edit=x?id:null;ui.sheet=null;
+ openSheet(`<header><h1>${x?"Change this pretend trade":"Add a pretend trade"}</h1><button class="x" data-do="close" aria-label="Close">×</button></header>
+ <form id="pretend" class="form" novalidate><label>Ticker<input name="ticker" list="tickers" autocomplete="off" autocapitalize="characters" value="${esc(v.ticker||"")}"></label>${tickerList()}
+ <label>Date bought<input name="buyDate" type="date" max="${today()}" value="${esc(v.buyDate)}"></label><label>Price in USD<input name="buyPrice" type="number" min="0" step="any" value="${v.buyPrice??""}"></label><label>Amount in USD<input name="amount" type="number" min="0" step="any" value="${v.amount??""}"></label>
+ <label>Why buy it?<input name="note" maxlength="200" autocomplete="off" value="${esc(v.note||"")}"></label>
+ <label>Date sold, if sold<input name="sellDate" type="date" max="${today()}" value="${esc(v.sellDate||"")}"></label><label>Selling price in USD<input name="sellPrice" type="number" min="0" step="any" value="${v.sellPrice??""}"></label>
+ <p class="error" role="alert"></p><div class="row end">${x?`<button type="button" class="btn danger" data-do="deletepretend">Delete</button>`:""}<button class="btn primary">${x?"Save changes":"Add pretend trade"}</button></div></form>`);
+}
+// Suggest that day's close while the price is still empty.
+function suggestPrice(f){
+ const p=points(cleanTicker(f.ticker.value));
+ for(const[d,v]of[[f.buyDate,f.buyPrice],[f.sellDate,f.sellPrice]])if(!v.value&&d.value){const c=Calc.closeOn(p,d.value);if(c)v.value=c}
+}
+function savePretend(f){
+ const x={ticker:cleanTicker(f.ticker.value),buyDate:f.buyDate.value,buyPrice:+f.buyPrice.value||0,amount:+f.amount.value||0,note:f.note.value.trim(),sellDate:f.sellDate.value,sellPrice:+f.sellPrice.value||0};
+ const e=!x.ticker?"Enter a ticker.":!x.buyDate?"Choose the date bought.":!(x.buyPrice>0)?"Enter a price above 0.":!(x.amount>0)?"Enter an amount above 0.":!!x.sellDate!==x.sellPrice>0?"Enter both a selling date and a selling price, or neither.":x.sellDate&&x.sellDate<x.buyDate?"The selling date is before the date bought.":"";
+ if(e){$(".error",f).textContent=e;return}
+ if(!x.sellDate){delete x.sellDate;delete x.sellPrice}
+ const i=state.journal.findIndex(j=>j.id===ui.edit);
+ if(i>=0)state.journal[i]={id:ui.edit,...x};else state.journal.push({id:newId(),...x});
+ closeSheet();changed();toast(i>=0?"Pretend trade changed":"Pretend trade added");
+}
+function deletePretend(){
+ const i=state.journal.findIndex(j=>j.id===ui.edit);if(i<0)return;const[x]=state.journal.splice(i,1);
+ closeSheet();changed();toast("Pretend trade deleted","Undo",()=>{state.journal.splice(i,0,x);changed()});
+}
 
 /* ---------- Stocks ---------- */
 const STOCK_COLS={ticker:["Stock",x=>x.ticker],spark:["Past year",null],price:["Price",x=>x.price],d1:["Last day",x=>x.d1],m1:["1 month",x=>x.m1],y1:["1 year",x=>x.y1],fromHigh:["Below high",x=>x.fromHigh],cap:["Market value",x=>x.cap],pe:["Price to earnings",x=>x.pe],growth:["Sales growth",x=>x.growth],margin:["Operating margin",x=>x.margin]};
@@ -465,7 +561,7 @@ function restore(text){
  const d=JSON.parse(text);if(d.app!=="portfolio-os"||!Array.isArray(d.state?.transactions))throw new Error("Not a Portfolio OS backup");
  const before=state;state=normalize(d.state);
  for(const x of state.transactions){x.ticker=cleanTicker(x.ticker);x.qty=Number(x.qty)||0;x.price=Number(x.price)||0}
- changed();toast(`${plural(state.transactions.length,"trade")} restored`,"Undo",()=>{state=before;changed()});
+ advancePaper();changed();toast(`${plural(state.transactions.length,"trade")} restored`,"Undo",()=>{state=before;changed()});
 }
 
 /* ---------- Example portfolio: made-up trades that are never saved ---------- */
@@ -478,7 +574,7 @@ function startDemo(){
  tx.push({id:newId(),ticker:big,type:"DIVIDEND",date:points(big).dates.at(-45),qty:1,price:6.4,commission:0});
  state=normalize({...structuredClone(state),transactions:tx,manualPrices:{}});cache.clear();ui.range="ALL";render();
 }
-function endDemo(){if(!demo)return;demo=false;state=loadState();cache.clear();render()}
+function endDemo(){if(!demo)return;demo=false;state=loadState();advancePaper();cache.clear();render()}
 
 /* ---------- Events ---------- */
 let toastTimer;
@@ -495,6 +591,7 @@ const actions={
  add:()=>openTrade(),addthis:()=>openTrade(null,ui.sheet),demo:startDemo,enddemo:endDemo,backup,
  restore:()=>{endDemo();pickFile(".json,application/json",restore)},
  watchlist:()=>{ui.scope="watch";ui.q="";ui.sector="";go("stocks")},more:()=>{ui.limit+=100;updateStocks()},moretx:()=>{ui.txLimit=Infinity;render()},
+ addpretend:()=>openPretend(),deletepretend:deletePretend,stoppaper:stopPaper,
  close:closeSheet,delete:deleteTrade,theme:()=>{theme(isDark()?"light":"dark");render();if(ui.sheet)openStock(ui.sheet,ui.sheetTab)},
  follow:()=>{const t=ui.sheet,on=state.watchlist.some(w=>w.ticker===t);state.watchlist=on?state.watchlist.filter(w=>w.ticker!==t):[...state.watchlist,{ticker:t,name:nameOf(t)||t}];changed();openStock(t,ui.sheetTab)}
 };
@@ -506,7 +603,7 @@ function setUi(k,v){
 }
 document.addEventListener("click",e=>{
  const d=$("#sheet");if(e.target===d)return closeSheet();
- const b=e.target.closest("[data-do],[data-page],[data-set][data-value],[data-tab],[data-sort],[data-untarget],[data-trade],[data-stock]");if(!b)return;
+ const b=e.target.closest("[data-do],[data-page],[data-set][data-value],[data-tab],[data-sort],[data-untarget],[data-trade],[data-journal],[data-stock]");if(!b)return;
  const s=b.dataset;
  if(s.do)actions[s.do]?.();
  else if(s.page)go(s.page);
@@ -515,21 +612,27 @@ document.addEventListener("click",e=>{
  else if(s.sort){const dir=s.kind==="sort"?"dir":"stockDir";ui[dir]=ui[s.kind]===s.sort?-ui[dir]:-1;ui[s.kind]=s.sort;s.kind==="sort"?render():updateStocks();$(`[data-sort="${s.sort}"]`)?.focus()}
  else if(s.untarget){state.allocation.splice(+s.untarget,1);changed()}
  else if(s.trade)openTrade(s.trade);
+ else if(s.journal)openPretend(s.journal);
  else if(s.stock)openStock(s.stock);
 });
 document.addEventListener("change",e=>{const t=e.target;
  if(t.id==="currency"){write(CURRENCY_KEY,t.value);render();if(currency()!==t.value)toast(`No ${t.value} exchange rate right now, so amounts are in USD.`)}
  else if(t.matches("select[data-set]"))setUi(t.dataset.set,t.value);
  else if(t.dataset.target){state.allocation[+t.dataset.target].pct=Math.max(0,Number(t.value)||0);changed()}
+ else if(t.dataset.fee){state.fees[t.dataset.fee]=Math.max(0,Number(t.value)||0);save();drawFee()}
+ else if(t.form?.id==="pretend")suggestPrice(t.form);
  else if(t.name==="type")tradeFields();
 });
 document.addEventListener("input",e=>{const t=e.target;
  if(t.id==="q"){ui.q=t.value;ui.limit=60;updateStocks()}
  else if(t.id==="amount"){ui.amount=t.value;drawBuy()}
+ else if(t.id==="feeAmount"){ui.feeAmount=t.value;drawFee()}
  else if(t.id==="move"){ui.move=Number(t.value);drawWhatIf()}
 });
 document.addEventListener("submit",e=>{e.preventDefault();const f=e.target;
  if(f.id==="trade")saveTrade(f);
+ else if(f.id==="pretend")savePretend(f);
+ else if(f.id==="startPaper")startPaper(f);
  else if(f.id==="manual"){const v=Number(f.price.value);if(v>0){state.manualPrices[ui.sheet]={price:v,date:today()};const t=ui.sheet;changed();openStock(t)}}
  else if(f.id==="addTarget"){const t=cleanTicker(f.t.value);if(!t)return;if(state.allocation.some(x=>x.ticker===t))return toast(`${t} is already in the plan.`);state.allocation.push({ticker:t,pct:0});changed();$$("[data-target]").at(-1)?.select()}
 });
