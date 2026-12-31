@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "scripts/update_daily_prices.py"
+      - "scripts/fund_signals.py"
       - ".github/workflows/daily-prices.yml"
   workflow_dispatch:
   schedule:
@@ -41,7 +42,7 @@ jobs:
         run: |
           git config user.name "portfolio-os-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add prices.json momentum.json
+          git add prices.json momentum.json funds.json
           if git diff --cached --quiet; then
             echo "No price changes."
           else
@@ -51,7 +52,7 @@ jobs:
             # of current main so overlapping generated-data commits cannot conflict.
             git fetch origin main
             git reset --mixed origin/main
-            git add prices.json momentum.json
+            git add prices.json momentum.json funds.json
             git commit -m "Update daily price history"
             git push
           fi

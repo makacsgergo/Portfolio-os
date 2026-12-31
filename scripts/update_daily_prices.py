@@ -2,11 +2,13 @@ import json, os, time
 from datetime import date, timedelta
 from pathlib import Path
 import requests
+import fund_signals
 
 ROOT = Path(__file__).resolve().parents[1]
 UNIVERSE = ROOT / "universe.json"
 OUTPUT = ROOT / "prices.json"
 MOMENTUM = ROOT / "momentum.json"
+FUNDS = ROOT / "funds.json"
 
 UA = os.environ.get("SEC_USER_AGENT", "Portfolio OS research app contact@example.com")
 HEADERS = {"User-Agent": UA, "Accept-Encoding": "gzip, deflate"}
@@ -119,6 +121,8 @@ def main():
     old = json.loads(MOMENTUM.read_text()) if MOMENTUM.exists() else {}
     momentum = update_momentum(old, sorted(series.get("SPY", {})), series, members)
     MOMENTUM.write_text(json.dumps(momentum) + "\n")
+    funds = fund_signals.fetch(get_json, CHART_URL, json.loads(FUNDS.read_text()) if FUNDS.exists() else {})
+    FUNDS.write_text(json.dumps(funds) + "\n")
     print("Momentum months:", len(momentum["months"]))
     print(f"Daily prices: {successful} ok, {len(failed)} failed")
     if failed:

@@ -64,3 +64,38 @@ test("index move is empty before its prices begin",()=>{
  const b={dates:D,closes:[10,11,12,13,14]};
  assert.equal(P.indexMove(b,"2025-01-01"),null);near(P.indexMove(b,"2026-01-31","2026-03-01"),.2);
 });
+
+/* Trend rule and fund rotation */
+const FD=["2026-01-29","2026-01-30","2026-02-02","2026-02-03","2026-02-04"],flat=[100,100,100,100,100];
+const fundFile=(over={})=>({dates:FD,values:Object.fromEntries(["CSSPX","A","B","C","D","E"].map(t=>[t,over[t]||flat])),
+ trend:{changes:[{signal:"2026-01-02",hold:true},{signal:"2026-01-30",hold:false},{signal:"2026-02-03",hold:true}]},
+ months:[{signal:"2025-12-30",picks:["A","B","C","D"],missing:[]},{signal:"2026-01-30",picks:["A","B","E"],missing:[]}]});
+const cutFunds=(f,n)=>({...f,dates:f.dates.slice(0,n),values:Object.fromEntries(Object.entries(f.values).map(([t,v])=>[t,v.slice(0,n)]))});
+test("trend rule trades the day after each signal",()=>{
+ const f=fundFile({CSSPX:[100,90,80,60,120]}),p=P.updateFunds(P.startFunds("trend",1000,cutFunds(f,1),free),f,free);
+ assert.deepEqual(p.trades.map(t=>[t.date,t.type,t.price]),[["2026-01-29","BUY",100],["2026-02-02","SELL",80],["2026-02-04","BUY",120]]);
+ near(P.worth(p),800);near(p.log.at(-1).bench,1200);
+});
+test("trend rule can start by waiting in cash",()=>{
+ const f=fundFile(),p=P.startFunds("trend",1000,cutFunds(f,3),fee);
+ assert.equal(p.positions.length,0);assert.equal(p.cash,1000);assert.equal(p.log.length,1);
+});
+test("rotation swaps only what changed and leaves an empty place in cash",()=>{
+ const f=fundFile(),p=P.updateFunds(P.startFunds("rotation",1000,cutFunds(f,2),free),f,free);
+ assert.deepEqual(p.positions.map(x=>x.ticker).sort(),["A","B","E"]);near(p.cash,250);assert.equal(p.trades.length,7);
+ assert.equal(p.trades.at(-1).date,"2026-02-02");
+});
+test("rotation keeps a fund whose prices are missing",()=>{
+ const f=fundFile();f.months[1].missing=["C"];
+ const p=P.updateFunds(P.startFunds("rotation",1000,cutFunds(f,2),free),f,free);
+ assert.deepEqual(p.positions.map(x=>x.ticker).sort(),["A","B","C","E"]);
+});
+test("fund portfolios give the same result daily or in one go",()=>{
+ const f=fundFile({A:[100,103,99,104,108],E:[50,51,52,49,55]});
+ for(const k of["trend","rotation"]){const p=P.startFunds(k,1000,cutFunds(f,1),fee);let s=p;for(let n=2;n<=5;n++)s=P.updateFunds(s,cutFunds(f,n),fee);assert.deepEqual(s,P.updateFunds(p,f,fee));assert.equal(P.updateFunds(s,f,fee),s)}
+});
+test("too little money does not start a fund portfolio",()=>assert.equal(P.startFunds("rotation",3,fundFile(),fee),null));
+test("trend gap compares with the 200-day average",()=>{
+ const v=[...Array(200).fill(100),110],g=P.trendGap({dates:v.map((_,i)=>"d"+i),values:{CSSPX:v}});
+ assert.equal(g.gaps.length,2);near(g.gaps[0],0);near(g.gaps[1],110/100.05-1);
+});

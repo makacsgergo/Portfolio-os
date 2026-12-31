@@ -1,4 +1,4 @@
-// Swing-trading practice maths: order fees, the momentum paper portfolio and the trade journal.
+// Swing-trading practice maths: order fees, the paper portfolios and the trade journal.
 // No page access here, so tests/practice.test.js can run it in Node. All amounts are in USD.
 (function(root){
 "use strict";
@@ -75,6 +75,59 @@ function update(saved,momentum,prices,fee){
  return p;
 }
 
+/* The trend rule and the fund rotation. Both follow signals made after a close and trade at the next one. */
+const SP="CSSPX",PLACES={trend:1,rotation:4};
+const fundPrices=f=>({tickers:Object.fromEntries(Object.entries(f.values).map(([t,closes])=>[t,{dates:f.dates,closes}]))});
+const signals=(kind,f)=>kind==="trend"?(f.trend?.changes||[]).map(c=>({signal:c.signal,want:c.hold?[SP]:[],missing:[]})):(f.months||[]).map(m=>({signal:m.signal,want:m.picks,missing:m.missing}));
+// Sell what is no longer wanted and buy what is new. Funds that stay are left alone.
+function followFunds(p,s,places,date,prices,fee){
+ for(const x of p.positions.filter(x=>!s.want.includes(x.ticker)&&!s.missing.includes(x.ticker))){
+  const value=x.qty*x.last,cost=orderCost(value,fee);
+  p.cash+=value-cost;p.positions=p.positions.filter(y=>y!==x);
+  p.trades.push({date,ticker:x.ticker,type:"SELL",qty:x.qty,price:x.last,fee:cost,profit:value-cost-x.cost});
+ }
+ const slot=worth(p)/places;
+ for(const ticker of s.want){
+  if(p.positions.length>=places)break;
+  if(p.positions.some(x=>x.ticker===ticker))continue;
+  const price=latest(points(prices,ticker),date),room=Math.min(slot,p.cash);
+  if(!price||room<slot/2)continue;
+  const value=affordable(room,fee);if(!value)continue;
+  const cost=orderCost(value,fee);
+  p.cash-=value+cost;p.positions.push({ticker,qty:value/price,last:price,cost:value+cost,since:date});
+  p.trades.push({date,ticker,type:"BUY",qty:value/price,price,fee:cost});
+ }
+ p.signal=s.signal;
+}
+// Starts from the signal in force today, which can mean waiting in cash.
+function startFunds(kind,capital,funds,fee){
+ const date=funds?.dates?.at(-1);if(!date||!(capital>0))return null;
+ const s=signals(kind,funds).filter(s=>s.signal<date).at(-1),prices=fundPrices(funds),price=latest(points(prices,SP),date),units=affordable(capital,fee)/price;
+ if(!s||!price||!affordable(capital/PLACES[kind],fee))return null;
+ const p={kind,capital,cash:capital,start:date,last:date,positions:[],trades:[],log:[],benchUnits:units};
+ followFunds(p,s,PLACES[kind],date,prices,fee);
+ p.log.push({date,value:worth(p),bench:units*price});
+ return p;
+}
+function updateFunds(saved,funds,fee){
+ const days=(saved&&funds?.dates||[]).filter(d=>d>saved.last);if(!days.length)return saved;
+ const p=structuredClone(saved),prices=fundPrices(funds),all=signals(p.kind,funds),pts={};
+ const at=(t,d)=>latest(pts[t]??=points(prices,t),d);
+ for(const date of days){
+  for(const x of p.positions)x.last=at(x.ticker,date)??x.last;
+  const due=all.filter(s=>s.signal>p.signal&&s.signal<date).at(-1);
+  if(due)followFunds(p,due,PLACES[p.kind],date,prices,fee);
+  p.last=date;p.log.push({date,value:worth(p),bench:p.benchUnits*at(SP,date)});
+ }
+ return p;
+}
+// How far the S&P 500 fund closed from its 200-day average, for the days that have one.
+function trendGap(funds){
+ const v=funds?.values?.[SP]||[],out={dates:[],gaps:[]};let sum=0;
+ v.forEach((x,i)=>{sum+=x-(i>=200?v[i-200]:0);if(i>=199){out.dates.push(funds.dates[i]);out.gaps.push(x/(sum/200)-1)}});
+ return out;
+}
+
 // Pair each sale with the earliest shares still held, so every finished or open trade is one row.
 function roundTrips(txs){
  const lots={},out=[];
@@ -104,6 +157,6 @@ function indexMove(bench,from,to){
  return a&&b?b/a-1:null;
 }
 
-const api={SLOTS,orderCost,affordable,breakEven,start,update,worth,roundTrips,pretend,indexMove};
+const api={SLOTS,SP,PLACES,startFunds,updateFunds,trendGap,orderCost,affordable,breakEven,start,update,worth,roundTrips,pretend,indexMove};
 if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.Practice=api;
 })(typeof window==="undefined"?globalThis:window);
